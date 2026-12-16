@@ -1,6 +1,6 @@
 ---
-title: tools
-description: savar's tools
+title: Work
+description: Apps and tools I've built
 ---
 
 # My projects

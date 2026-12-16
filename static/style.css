@@ -472,7 +472,6 @@ header {
   font-weight: 600;
   font-size: 1.25rem;
   margin: 0rem 0 0 0rem;
-  text-transform: lowercase;
 }
 
 #cards img {
@@ -619,6 +618,20 @@ blockquote .by::before {
 @media screen and (max-width: 600px) {
   #cards-article {
     grid-template-columns: repeat(1, 1fr);
-    gap: 30px;
+    gap: 16px;
+  }
+  #cards-article img {
+    height: 110px;
+  }
+  #cards { gap: 16px; }
+  .card-article>.title-date, .card>.title-date {
+    padding: 1.25rem 1.25rem;
+  }
+  .arrow-icon {
+    top: 1.25rem;
+    right: 1.25rem;
+  }
+  .card .description {
+    margin-bottom: 1rem;
   }
 }
