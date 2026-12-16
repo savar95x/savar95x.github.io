@@ -124,7 +124,8 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
   border: 0;
   background: linear-gradient(var(--clr-bg3), var(--clr-bg3)) top center / calc(100% - 8vw) 1px no-repeat;
 }
-.footer-left { display: flex; align-items: baseline; gap: 0.75rem; }
+.footer-left { display: flex; align-items: center; gap: 0.75rem; line-height: 1; }
+.footer-left > * { line-height: 1; }
 .site-footer a.footer-name {
   font-family: "Playfair Display"; font-style: italic; font-weight: 600;
   font-size: 1rem !important; color: var(--clr-fg2) !important;
@@ -165,11 +166,31 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .big-text, .dim-text.big-text { transition: color 0.15s ease; }
 .recents .big-text, .dim-text.big-text { color: var(--clr-fg2) !important; }
 .big-text:hover, .dim-text.big-text:hover { color: var(--clr-fg) !important; }
-.big-text .larrow, .big-text .rarrow { width: 16px; height: 16px; color: var(--clr-gray); transition: color 0.15s ease, transform 0.15s ease !important; }
+/* "All posts ›" and "‹ Back to …": text brightens, a hairline draws under the
+   label from the caret's side, and the caret steps 2px in its direction. CSS only. */
+.big-text { gap: 0.3rem; position: relative; }
+.big-text .larrow, .big-text .rarrow {
+  width: 16px; height: 16px; flex-shrink: 0; color: var(--clr-gray);
+  transition: color 0.15s ease, transform 0.2s ease !important;
+}
 .big-text:hover .larrow, .big-text:hover .rarrow { color: var(--clr-fg); }
 .big-text:hover .larrow { transform: translateX(-2px); }
 .big-text:hover .rarrow { transform: translateX(2px); }
-.big-text { gap: 0.3rem; }
+.big-text::after {
+  content: ''; position: absolute; bottom: -3px; height: 1px;
+  background: currentColor; opacity: 0.5;
+  transform: scaleX(0); transition: transform 0.2s ease;
+}
+/* forward links: label first, line grows left to right */
+.big-text:has(.rarrow)::after { left: 0; right: calc(16px + 0.3rem); transform-origin: left; }
+/* back links: caret first, line grows right to left from the caret */
+.big-text:has(.larrow)::after { left: calc(16px + 0.3rem); right: 0; transform-origin: left; }
+.big-text:hover::after { transform: scaleX(1); }
+
+/* back links: label lines up with the content edge, caret hangs in the margin */
+@media screen and (min-width: 720px) {
+  a.dim-text.big-text:has(.larrow) { margin-left: calc(-16px - 0.3rem); }
+}
 .card:hover .heading, .card-article:hover .heading-article,
 .read-next-article:hover .heading-article { color: var(--clr-fg) !important; }
 
