@@ -19,18 +19,23 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .line-heading::after { border-bottom-color: var(--clr-bg4); }
 
 /* ---------- 2. Header: three links, a "now" status, sliding underline ---------- */
-.nav-links { position: relative; }
-.nav-links > a { transition: color 0.25s var(--ease-out); }
+/* nav: a short line under part of the word, grown from the left; pure CSS */
+.nav-links > a { padding-bottom: 0; transition: color 0.2s ease; }
 .nav-links > a:not(.nav-link-active) { color: var(--clr-fg2); }
 .nav-links > a:hover { color: var(--clr-fg); }
-/* the JS-driven indicator replaces the per-link underline when available */
-.has-indicator .nav-links > a::after { display: none; }
-.nav-indicator {
-  position: absolute; bottom: -4px; left: 0; height: 2px; width: 0;
-  background: var(--clr-accent); border-radius: 2px; opacity: 0;
-  transition: transform 0.3s var(--ease-out), width 0.3s var(--ease-out);
+.nav-links > a::after {
+  bottom: -3px; height: 1.5px; border-radius: 1px; width: 0;
+  transition: width 0.25s cubic-bezier(0.2, 0.9, 0.3, 1);
 }
-.scrolled { border-bottom: 1px solid var(--clr-bg3); }
+.nav-links > a:hover::after,
+.nav-link-active::after, .nav-link-active:hover::after { width: 40% !important; }
+
+/* frosted header once scrolled */
+.scrolled { background: rgba(10, 10, 10, 0.72) !important; }
+#header-wrapper.scrolled, .scrolled {
+  backdrop-filter: blur(14px) saturate(140%); -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 1px solid var(--clr-bg3);
+}
 
 @media screen and (max-width: 560px) {
   .nav-links { gap: 22px; }
@@ -47,25 +52,32 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 /* ---------- 4. Cards ---------- */
 .card, .card-article, .note-card {
   background: var(--clr-bg-alt2);
-  border: 1px solid var(--clr-bg4);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.02) inset, 0 8px 24px -12px rgba(0, 0, 0, 0.6);
-  transition: transform 0.35s var(--ease-out), border-color 0.35s var(--ease-out),
-              background 0.35s var(--ease-out), box-shadow 0.35s var(--ease-out), color 0.25s ease;
+  border: 1px solid var(--clr-bg3);
+  box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
 }
+/* keep text colour fixed: no blue flash when the cursor leaves */
+.card, .card-article, .card:hover, .card-article:hover { color: var(--clr-fg); }
 .card:hover, .card-article:hover {
   transform: translateY(-2px);
   background: var(--clr-bg2);
   border-color: var(--clr-bg5);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 16px 32px -16px rgba(0, 0, 0, 0.8);
 }
+.arrow-icon { color: var(--clr-gray); transition: color 0.2s ease; }
+.card:hover .arrow-icon { color: var(--clr-fg2); }
 .card:active, .card-article:active { transform: translateY(0); }
+.button:active { transform: translateY(1px); }
 .card-article { overflow: hidden; height: 100%; }
 #cards-article > *, #cards > * { min-width: 0; }
 .card-img { display: block; overflow: hidden; border-radius: 9px 9px 0 0; }
-/* images: natural colour, slightly muted, no change on hover */
+/* images: natural colour, slightly muted, no change on hover.
+   Card images follow the card's top corners; article images get a soft
+   radius and a hairline border so they don't bleed into the dark page. */
 .card-img img, .card-article img, .card img, .prose img {
-  border-radius: 0; filter: saturate(0.85) !important; transform: none !important;
+  filter: saturate(0.85) !important; transform: none !important;
 }
+.card-img img, .card-article img { border-radius: 0 !important; }
+.card-img { border-bottom: 1px solid var(--clr-bg3); }
 .tag {
   border-color: var(--clr-bg4); background: var(--clr-bg3);
   border-radius: 4px; color: var(--clr-fg2);
@@ -85,7 +97,7 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .prose ul, .prose ol { padding-left: 1.25rem; margin: 0 0 1.3em 0; }
 .prose li + li { margin-top: 0.35em; }
 .prose figure, .prose .image-container, .prose table, .prose .youtube-lite { max-width: none; }
-.prose img { border-radius: 10px !important; }
+.prose img { border-radius: 8px !important; border: 1px solid var(--clr-bg4); }
 .prose blockquote {
   margin: 2.2rem 0; padding: 0.25rem 0 0.25rem 1.5rem;
   border-left: 2px solid var(--clr-accent);
@@ -121,33 +133,22 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .toc a { border: 0 !important; font-weight: 400 !important; color: var(--clr-fg2) !important; }
 .toc a:hover { color: var(--clr-accent) !important; }
 
-/* ---------- 7. Footer ---------- */
+/* ---------- 7. Footer: one quiet line ---------- */
 .site-footer {
-  display: block; text-align: left;
-  max-width: 900px; margin: var(--section-gap) auto 0; padding: 2.5rem 4vw 2rem;
-  border-top: 1px solid var(--clr-bg4);
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 0.75rem 1.5rem; text-align: left;
+  max-width: 900px; margin: var(--section-gap) auto 0; padding: 1.5rem 4vw 2rem;
+  border: 0; /* hairline drawn inside the padding so it lines up with the content */
+  background: linear-gradient(var(--clr-bg3), var(--clr-bg3)) top center / calc(100% - 8vw) 1px no-repeat;
+  font-size: 0.8rem; color: var(--clr-fg-dark);
 }
-.footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem; }
-.footer-brand { display: flex; flex-direction: column; gap: 0.5rem; max-width: 22rem; }
-.site-footer a.footer-name {
-  font-family: "Playfair Display"; font-style: italic; font-weight: 600;
-  font-size: 1.25rem !important; color: var(--clr-fg) !important;
+.footer-links-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.25rem; }
+.site-footer a {
+  margin: 0; color: var(--clr-fg-dark) !important; font-size: 0.8rem !important;
+  transition: color 0.2s ease;
 }
-.footer-tagline { color: var(--clr-gray); font-size: 0.9rem; }
-.footer-cols { display: flex; gap: clamp(2.5rem, 8vw, 5rem); }
-.footer-col { display: flex; flex-direction: column; gap: 0.55rem; }
-.footer-col-title {
-  font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase;
-  color: var(--clr-gray); font-weight: 600; margin-bottom: 0.25rem;
-}
-.site-footer a { margin: 0; color: var(--clr-fg2); font-size: 0.9rem !important; transition: color 0.2s ease; }
-.site-footer a:hover { color: var(--clr-accent); }
-.footer-bottom {
-  display: flex; justify-content: space-between; gap: 1rem; margin-top: 2.5rem;
-  padding-top: 1.25rem; border-top: 1px solid var(--clr-bg3);
-  color: var(--clr-gray); font-size: 0.85rem;
-}
-.footer-bottom a { color: var(--clr-gray) !important; font-size: 0.85rem !important; }
+.site-footer a:hover { color: var(--clr-fg2) !important; }
+.footer-sep { width: 1px; height: 0.8rem; background: var(--clr-bg4); }
 
 /* ---------- 8. 404 ---------- */
 .not-found { display: flex; flex-direction: column; justify-content: center; }
@@ -178,9 +179,12 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .recents .big-text, .dim-text.big-text { color: var(--clr-fg2) !important; }
 .big-text:hover, .dim-text.big-text:hover { color: var(--clr-fg) !important; }
 .big-text:hover svg { fill: var(--clr-fg) !important; }
+.big-text .larrow, .big-text .rarrow { width: 16px; height: 16px; transition: transform 0.2s ease, fill 0.2s ease !important; }
+.big-text:hover .larrow { transform: translateX(-3px); }
+.big-text:hover .rarrow { transform: translateX(3px); }
+.big-text { gap: 0.35rem; }
 .card:hover .heading, .card-article:hover .heading-article,
 .read-next-article:hover .heading-article { color: var(--clr-fg) !important; }
-.site-footer a:hover { color: var(--clr-fg) !important; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }

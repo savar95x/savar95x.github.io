@@ -9,7 +9,6 @@
 		<a {{ if or (strings.Contains $p "/blog/") (strings.Contains $p "/notes/") }}class="nav-link-active" aria-current="page"{{ end }} href=/blog/>Writing</a>
 		<a {{ if strings.Contains $p "/work/" }}class="nav-link-active" aria-current="page"{{ end }} href=/work/>Work</a>
 		<a {{ if strings.Contains $p "/about/" }}class="nav-link-active" aria-current="page"{{ end }} href=/about/>About</a>
-		<span class="nav-indicator" aria-hidden="true"></span>
 	</nav>
 </header>
 </section>

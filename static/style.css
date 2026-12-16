@@ -472,6 +472,7 @@ header {
   font-weight: 600;
   font-size: 1.25rem;
   margin: 0rem 0 0 0rem;
+  text-transform: lowercase;
 }
 
 #cards img {
