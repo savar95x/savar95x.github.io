@@ -1,5 +1,5 @@
 {{ partial "head" . }}
-<link rel="stylesheet" href="/article.css">
+<link rel="stylesheet" href="/article.css?v={{ now.Unix }}">
 <body>
 	{{ partial "header" . }}
 <main>
@@ -85,5 +85,5 @@
 </main>
 	{{ partial "footer" . }}
 </body>
-<script src=/js/cpybtn.js></script>
+<script src="/js/cpybtn.js?v={{ now.Unix }}"></script>
 </html>
