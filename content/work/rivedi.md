@@ -5,7 +5,7 @@ date: 2026-12-16T20:00:00+05:30
 layout: article
 time: "5 min read"
 image: "/imgs/rivedi/banner.webp"
-tags: ["Android", "Kotlin", "Jetpack Compose"]
+tags: ["Android", "Kotlin"]
 ---
 
 Rivedi (Italian for *see again*) is a private journal for what you watch, on Android. You log a film or a show, give
