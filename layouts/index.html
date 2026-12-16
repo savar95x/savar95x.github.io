@@ -1,10 +1,10 @@
-{{ partial "head.html" }}
+{{ partial "head.html" . }}
 <body>
-  {{ partial "header.html" }}
+  {{ partial "header.html" . }}
   <main>
     <section id=container> 
       <section class=div>
-        <img class=round-image src=/imgs/me/main.jpg aria-label="my picture" />
+        <img class=round-image src=/imgs/me/main.jpg alt="Savar, standing outdoors with his arms crossed" />
         <section>
           <h1>Hello, I'm <span class=highlight1>Savar</span>.</h1>
           <p class=bold>A graduate of <span class="highlight3">IIT Madras</span>, in <span class="highlight2">Electrical Engineering</span>.<br>This is my corner on the web, feel free to explore around!</p>
@@ -41,13 +41,13 @@
           {{ $posts := $mainDirPosts | first 4 }}
           {{ range $posts }}
           <a class=card-article href="{{ if .Params.redirect }}{{ .Params.redirect }}{{ else }}{{ .RelPermalink }}{{ end }}">
-            <img src="{{ .Params.image }}" alt="{{ .Params.image }}">
+            <span class="card-img"><img src="{{ .Params.image }}" alt="" loading=lazy></span>
         <section class=title-date>
           <span>
             <span class="tag-article">{{ index .Params.tags 0 }}</span>
             <span class="date">{{ .Date.Format "Jan 02, 2006" }}</span>
           </span>
-          <span class="heading-article">{{ .Title }}</span>
+          <span class="heading-article" style="view-transition-name: t-{{ .File.ContentBaseName | urlize }}">{{ .Title }}</span>
           <span class="description">{{ .Description}} </span>
         </section>
 			</a>
@@ -96,7 +96,7 @@
       </section>
     </section>
   </main>
-  {{ partial "footer.html" }}
+  {{ partial "footer.html" . }}
   <!--inspirations
     anders noren andersnoren.se
     milad alizadeh mil.ad

@@ -4,6 +4,7 @@ description: "What I'm doing these days"
 date: 2026-12-16T21:00:00+05:30
 lastmod: 2026-12-16T21:00:00+05:30
 layout: now
+status: "building Rivedi"
 draft: false
 ---
 

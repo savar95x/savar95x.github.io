@@ -8,6 +8,11 @@
 		<section class=description>
 			{{ .Content }}
 		</section>
+		<nav class="writing-tabs" aria-label="Writing">
+			<a href="/blog/" {{ if eq .Section "blog" }}class="active" aria-current="page"{{ end }}>Articles</a>
+			<a href="/notes/" {{ if eq .Section "notes" }}class="active" aria-current="page"{{ end }}>Notes</a>
+		</nav>
+
     <br>
     <br>
     <!--

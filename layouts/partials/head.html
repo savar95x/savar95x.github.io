@@ -4,31 +4,34 @@
 	<title>{{ if .Title }}{{ .Title }} | {{ .Site.Title }}{{ else }}savar's website{{ end }}</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="dark light">
+  <meta name="color-scheme" content="dark">
 	
 	<!-- SEO Meta -->
-	<meta name="description" content="{{ if .Description }}{{ .Description }}{{else}}savar's personal website{{ end }}" />
-	<meta property="og:title" content="{{ .Title }}">
-	<meta property="og:description" content="{{ .Description }}">
+	{{ $desc := .Description | default "Savar's corner of the web: things he's built and things worth writing down." }}
+	{{ $title := cond .IsHome "Savar" (printf "%s | Savar" .Title) }}
+	{{ $img := .Params.image | default "/imgs/me/main.jpg" }}
+	<meta name="description" content="{{ $desc }}" />
+	<link rel="canonical" href="{{ .Permalink }}">
+	<meta property="og:site_name" content="Savar">
+	<meta property="og:title" content="{{ $title }}">
+	<meta property="og:description" content="{{ $desc }}">
 	<meta property="og:url" content="{{ .Permalink }}">
-	<meta property="og:type" content="website">
+	<meta property="og:image" content="{{ $img | absURL }}">
+	<meta property="og:type" content="{{ if and .IsPage (eq .Section "blog") }}article{{ else }}website{{ end }}">
+	{{ if and .IsPage (eq .Section "blog") }}<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ end }}
 	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="{{ .Title }}">
-	<meta name="twitter:description" content="{{ .Description }}">
-
-	<!-- Styles & Icons -->
-	<!--before-->
-  <link rel="stylesheet" href="/preload.css">
-  <script src="/js/preloader.js"></script>
-  <noscript>
-    <style>body { visibility: visible; opacity: 1; }</style>
-  </noscript>
+	<meta name="twitter:title" content="{{ $title }}">
+	<meta name="twitter:description" content="{{ $desc }}">
+	<meta name="twitter:image" content="{{ $img | absURL }}">
+	<meta name="theme-color" content="#0b0c0f">
+	<link rel="alternate" type="application/rss+xml" title="Savar's blog" href="/blog/index.xml">
 
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
 	<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap" rel="stylesheet">
 	<!--now put other stuff-->
 	<link rel="stylesheet" href="/style.css"> <!--preload this-->
+	<link rel="stylesheet" href="/uplift.css">
 	<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 	<link rel="alternate icon" type="image/png" href="/favicon.png">
 
