@@ -4,10 +4,10 @@ description: "What I'm doing these days"
 date: 2026-12-16T21:00:00+05:30
 lastmod: 2026-12-16T21:00:00+05:30
 layout: now
-draft: true
+draft: false
 ---
 
-<!-- Set draft: false when it's ready, and bump lastmod whenever you update it. -->
+<!-- Bump lastmod whenever you update this page. -->
 
 ## Building
 - [Rivedi](/work/rivedi/), a private journal for the films and shows I watch
@@ -20,7 +20,3 @@ draft: true
 - Rick and Morty
 - Chernobyl
 
-## Training
-- In the gym at least four days a week, building an aesthetic physique
-- Sorting out food and sleep first, since everything else rests on them
-- Learning football from scratch: ball control now, game sense later

@@ -9,6 +9,7 @@
 		<!--a {{ if eq .RelPermalink "/blog/" }}class="fg-alt"{{ end }} href=/blog>blog</a-->
 		<a {{ if strings.Contains .RelPermalink "/blog/" }}class="nav-link-active"{{ end }} href=/blog>Blog</a>
 		<a {{ if strings.Contains .RelPermalink "/notes/" }}class="nav-link-active"{{ end }} href=/notes>Notes</a>
+		<a {{ if strings.Contains .RelPermalink "/now/" }}class="nav-link-active"{{ end }} href=/now>Now</a>
 		<a {{ if strings.Contains .RelPermalink "/about/" }}class="nav-link-active"{{ end }} href=/about>About</a>
 		<a {{ if strings.Contains .RelPermalink "/work/" }}class="nav-link-active"{{ end }} href=/work>Work</a>
 	</section>
