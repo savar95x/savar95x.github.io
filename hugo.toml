@@ -1,7 +1,8 @@
 baseURL = 'https://savar.is-a.dev/'
 locale = 'en-us'
 title = 'savar'
-disableKinds = ["taxonomy", "sitemap", "404", "robotsTXT"]
+disableKinds = ["taxonomy"]
+enableRobotsTXT = true
 [markup.goldmark.renderer]
   unsafe = true
 [minify]
@@ -9,3 +10,7 @@ disableKinds = ["taxonomy", "sitemap", "404", "robotsTXT"]
   minifyOutput = true
 [security]
   allowContent = ['.*']
+
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3

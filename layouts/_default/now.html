@@ -2,6 +2,7 @@
 <link rel="stylesheet" href="/article.css">
 <body>
 	{{ partial "header" . }}
+<div class="read-progress" aria-hidden="true"></div>
 <main>
 <section id=container>
 	<a class="dim-text big-text" style="color: var(--clr-fg);" href=/> <svg class="larrow" width="20" height="20" viewBox="0 0 24 24" fill="var(--clr-gray)"> <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/> </svg> Back to Home</a>
@@ -13,7 +14,7 @@
                   {{ end }}
                 </section>
                 {{ end }}
-		<h1 style="margin-bottom: 0.5rem;">{{ .Title }}</h1>
+		<h1 style="margin-bottom: 0.5rem; view-transition-name: t-{{ .File.ContentBaseName | urlize }}">{{ .Title }}</h1>
       {{ with .Description }}
       <span class="small-caps-text">{{ . }}</span>
       <br>
@@ -37,7 +38,10 @@
     <hr style="margin-top: 1rem;">
 	</div>
   <br>
-	{{ .Content }}
+	{{ if and (gt .WordCount 700) (ge (len (findRE "<li>" .TableOfContents)) 3) }}
+	<details class="toc"><summary>Contents</summary>{{ .TableOfContents }}</details>
+	{{ end }}
+	<div class="prose">{{ .Content }}</div>
 	<!--i>This page was last edited on {{ .Lastmod.Format "02 Jan 2006 at 03:04 pm" }}</i-->
   <br>
   <br>
