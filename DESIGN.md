@@ -4,6 +4,10 @@ The site should feel **minimal, static and snappy**: a quiet dark page where the
 content is the only thing that moves your eye. Every change should follow these rules.
 If a rule gets in the way, change the rule here first.
 
+This site is also the seed of a reusable Hugo theme. Layouts and styles should stay
+generic: personal content (name, links, intro, photo) belongs in content files or
+`hugo.toml`, not hard-coded in templates, so the theme can be lifted out later.
+
 ## Principles
 1. **Static.** Everything is on the page when it loads. No scroll reveals, no page
    transitions, no progress bars, no parallax.
@@ -52,12 +56,14 @@ to `--clr-fg2` on hover.
 - GitHub logo → opens a repository.
 - ↗ → opens something live elsewhere.
 - Scroll → opens a write-up on this site.
-- Chevrons (‹ ›) for "Back to …" and "All …" links.
+- Chevrons (‹ ›) for "Back to …" and "All …" links. On hover the label brightens, a 1 px
+  hairline draws under it and the chevron steps 2 px. Back links hang their chevron in
+  the left margin so the label lines up with the content edge.
 
 ## Layout
 - Content width 900 px with 4 vw side padding; header, footer and hairlines align to it.
 - Section spacing: `--section-gap` (3–4 rem).
-- Phone: buttons and links keep at least 44 px touch height.
+- Buttons: 16 × 28 px padding on desktop, 12 × 18 px on phones.
 
 ## Footer
 One line. Left: name, then copyright (dimmer). Right: links in one group. All dim; hover
