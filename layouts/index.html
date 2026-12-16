@@ -19,20 +19,6 @@
           </section>
         </section>
       </section>
-      {{ $notes := where .Site.RegularPages "Section" "notes" }}
-      {{ with first 1 $notes }}
-      <section id=latest-note class=recents>
-        <h2 class=line-heading>Latest Note</h2>
-        {{ range . }}
-        <div class="note-card">
-          <span class="note-date">{{ .Date.Format "Jan 02, 2006" }}</span>
-          <div class="note-body">{{ .Content }}</div>
-        </div>
-        {{ end }}
-        <a class="big-text" href="/notes">All notes <svg class="rarrow" width="20" height="20" viewBox="0 0 24 24" style="fill: var(--clr-gray);"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg> </a>
-      </section>
-      <br>
-      {{ end }}
       <section id=writings class=recents>
         <h2 class=line-heading>Recent Writings</h2>
         <div id=cards-article>
@@ -41,13 +27,13 @@
           {{ $posts := $mainDirPosts | first 4 }}
           {{ range $posts }}
           <a class=card-article href="{{ if .Params.redirect }}{{ .Params.redirect }}{{ else }}{{ .RelPermalink }}{{ end }}">
-            <span class="card-img"><img src="{{ .Params.image }}" alt="" loading=lazy></span>
+            <span class="card-img"><img src="{{ .Params.image }}" alt=""></span>
         <section class=title-date>
           <span>
             <span class="tag-article">{{ index .Params.tags 0 }}</span>
             <span class="date">{{ .Date.Format "Jan 02, 2006" }}</span>
           </span>
-          <span class="heading-article" style="view-transition-name: t-{{ .File.ContentBaseName | urlize }}">{{ .Title }}</span>
+          <span class="heading-article">{{ .Title }}</span>
           <span class="description">{{ .Description}} </span>
         </section>
 			</a>
@@ -133,7 +119,7 @@
   color: var(--clr-gray);
 }
 .big-text:hover {
-  color: var(--clr-accent);
+  color: var(--clr-fg);
 }
 .get-in-touch {
   color: var(--clr-fg);

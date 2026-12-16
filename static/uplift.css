@@ -19,29 +19,6 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .line-heading::after { border-bottom-color: var(--clr-bg4); }
 
 /* ---------- 2. Header: three links, a "now" status, sliding underline ---------- */
-.home-link { display: flex; align-items: baseline; gap: 0.75rem; min-width: 0; }
-.home-link a.now-status {
-  font-family: var(--font-family); font-style: normal; font-weight: 400; bottom: 0;
-}
-.now-status {
-  display: inline-flex; align-items: center; gap: 0.45rem;
-  font-size: 0.8rem; color: var(--clr-gray) !important;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-  transition: color 0.3s var(--ease-out);
-}
-.now-status:hover { color: var(--clr-fg) !important; }
-.now-dot {
-  width: 6px; height: 6px; border-radius: 50%;
-  background: var(--clr-accent); flex-shrink: 0;
-  box-shadow: 0 0 0 0 color-mix(in srgb, var(--clr-accent) 60%, transparent);
-  animation: now-pulse 2.8s ease-out infinite;
-}
-@keyframes now-pulse {
-  0%   { box-shadow: 0 0 0 0 color-mix(in srgb, var(--clr-accent) 55%, transparent); }
-  70%  { box-shadow: 0 0 0 6px transparent; }
-  100% { box-shadow: 0 0 0 0 transparent; }
-}
-
 .nav-links { position: relative; }
 .nav-links > a { transition: color 0.25s var(--ease-out); }
 .nav-links > a:not(.nav-link-active) { color: var(--clr-fg2); }
@@ -51,12 +28,11 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .nav-indicator {
   position: absolute; bottom: -4px; left: 0; height: 2px; width: 0;
   background: var(--clr-accent); border-radius: 2px; opacity: 0;
-  transition: transform 0.35s var(--ease-out), width 0.35s var(--ease-out), opacity 0.2s ease;
+  transition: transform 0.3s var(--ease-out), width 0.3s var(--ease-out);
 }
 .scrolled { border-bottom: 1px solid var(--clr-bg3); }
 
 @media screen and (max-width: 560px) {
-  .now-status { display: none; }
   .nav-links { gap: 22px; }
 }
 
@@ -64,11 +40,9 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 #latest-note, #writings, #projects { margin-top: var(--section-gap); }
 #latest-note + br, #writings + br { display: none; }
 .recents .line-heading { margin-bottom: 1.5rem; }
-.round-image { transition: border-color 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out); }
-.div:hover .round-image {
-  border-color: color-mix(in srgb, var(--clr-accent) 45%, var(--clr-bg5));
-  box-shadow: 0 0 0 6px color-mix(in srgb, var(--clr-accent) 8%, transparent);
-}
+/* the photo keeps its grayscale-to-colour hover, now with a smooth fade */
+.round-image { filter: grayscale(75%); transition: filter 0.4s ease !important; }
+.round-image:hover { filter: grayscale(0%); }
 
 /* ---------- 4. Cards ---------- */
 .card, .card-article, .note-card {
@@ -88,44 +62,15 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .card-article { overflow: hidden; height: 100%; }
 #cards-article > *, #cards > * { min-width: 0; }
 .card-img { display: block; overflow: hidden; border-radius: 9px 9px 0 0; }
-.card-img img {
-  border-radius: 0 !important;
-  transition: transform 0.8s var(--ease-out), filter 0.5s ease;
+/* images: natural colour, slightly muted, no change on hover */
+.card-img img, .card-article img, .card img, .prose img {
+  border-radius: 0; filter: saturate(0.85) !important; transform: none !important;
 }
-.card-article:hover .card-img img { transform: scale(1.04); }
 .tag {
   border-color: var(--clr-bg4); background: var(--clr-bg3);
   border-radius: 4px; color: var(--clr-fg2);
 }
 .card:hover .tag { border-color: var(--clr-bg5); }
-
-/* ---------- 5. Writing tabs and tag filter ---------- */
-.writing-tabs {
-  display: flex; gap: 1.75rem; margin: 0 0 1.5rem 0;
-  border-bottom: 1px solid var(--clr-bg4);
-}
-.writing-tabs a {
-  padding: 0 0 0.75rem 0; margin-bottom: -1px;
-  color: var(--clr-fg3); font-weight: 500;
-  border-bottom: 2px solid transparent;
-  transition: color 0.25s ease, border-color 0.25s ease;
-}
-.writing-tabs a:hover { color: var(--clr-fg); }
-.writing-tabs a.active { color: var(--clr-fg); border-bottom-color: var(--clr-accent); }
-#wrapper > br { display: none; }
-#wrapper > .description { margin-bottom: 2rem; }
-
-.tag-filter { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.75rem 0; }
-.chip {
-  font: inherit; font-size: 0.85rem; cursor: pointer;
-  padding: 0.4rem 0.85rem; border-radius: 999px;
-  color: var(--clr-fg2); background: var(--clr-bg-alt2);
-  border: 1px solid var(--clr-bg4);
-  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
-}
-.chip:hover { color: var(--clr-fg); border-color: var(--clr-bg5); }
-.chip.active { color: var(--clr-bg); background: var(--clr-fg); border-color: var(--clr-fg); }
-.card-article.is-hidden { display: none; }
 
 /* ---------- 6. Reading: article typography, TOC, progress ---------- */
 .prose { max-width: 70ch; font-size: 1.0625rem; }
@@ -140,7 +85,7 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .prose ul, .prose ol { padding-left: 1.25rem; margin: 0 0 1.3em 0; }
 .prose li + li { margin-top: 0.35em; }
 .prose figure, .prose .image-container, .prose table, .prose .youtube-lite { max-width: none; }
-.prose img { border-radius: 10px; }
+.prose img { border-radius: 10px !important; }
 .prose blockquote {
   margin: 2.2rem 0; padding: 0.25rem 0 0.25rem 1.5rem;
   border-left: 2px solid var(--clr-accent);
@@ -175,12 +120,6 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .toc li::marker { content: none; }
 .toc a { border: 0 !important; font-weight: 400 !important; color: var(--clr-fg2) !important; }
 .toc a:hover { color: var(--clr-accent) !important; }
-
-.read-progress {
-  position: fixed; top: 0; left: 0; height: 2px; width: 100%;
-  background: var(--clr-accent); transform-origin: 0 50%; transform: scaleX(0);
-  z-index: 1100; pointer-events: none;
-}
 
 /* ---------- 7. Footer ---------- */
 .site-footer {
@@ -234,21 +173,15 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 }
 .skip-link:focus { top: 1rem; }
 
-/* ---------- 10. Motion: reveal on scroll, page transitions ---------- */
-.js-reveal .reveal { opacity: 0; transform: translateY(10px); }
-.js-reveal .reveal.in {
-  opacity: 1; transform: none;
-  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
-  transition-delay: var(--d, 0ms);
-}
-
-@view-transition { navigation: auto; }
-::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.28s; }
-::view-transition-group(*) { animation-duration: 0.45s; animation-timing-function: var(--ease-out); }
-#header-wrapper { view-transition-name: site-header; }
+/* ---------- 10. Quiet hovers: brighten, don't recolour ---------- */
+.big-text, .dim-text.big-text { transition: color 0.2s ease; }
+.recents .big-text, .dim-text.big-text { color: var(--clr-fg2) !important; }
+.big-text:hover, .dim-text.big-text:hover { color: var(--clr-fg) !important; }
+.big-text:hover svg { fill: var(--clr-fg) !important; }
+.card:hover .heading, .card-article:hover .heading-article,
+.read-next-article:hover .heading-article { color: var(--clr-fg) !important; }
+.site-footer a:hover { color: var(--clr-fg) !important; }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  .js-reveal .reveal { opacity: 1; transform: none; }
-  @view-transition { navigation: none; }
+  *, *::before, *::after { transition: none !important; }
 }

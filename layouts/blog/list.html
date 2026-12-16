@@ -8,16 +8,7 @@
 		<section class=description>
 			{{ .Content }}
 		</section>
-		<nav class="writing-tabs" aria-label="Writing">
-			<a href="/blog/" {{ if eq .Section "blog" }}class="active" aria-current="page"{{ end }}>Articles</a>
-			<a href="/notes/" {{ if eq .Section "notes" }}class="active" aria-current="page"{{ end }}>Notes</a>
-		</nav>
-		{{ $tags := slice }}
-		{{ range .RegularPages }}{{ with .Params.tags }}{{ $tags = $tags | append (index . 0) }}{{ end }}{{ end }}
-		<div class="tag-filter" role="group" aria-label="Filter by topic">
-			<button type="button" class="chip active" data-filter="all" aria-pressed="true">All</button>
-			{{ range ($tags | uniq) }}<button type="button" class="chip" data-filter="{{ . | urlize }}" aria-pressed="false">{{ . }}</button>{{ end }}
-		</div>
+
     <br>
     <br>
     <!--
@@ -32,13 +23,13 @@
 		<div id=cards-article>
 			{{ range sort .RegularPages "Date" "desc" }}
 			<a class=card-article data-tag="{{ with .Params.tags }}{{ index . 0 | urlize }}{{ end }}" {{ if .Params.redirect }}href="{{ .Params.redirect }}" target=_blank {{ else }} href="{{ .RelPermalink }}"{{ end }}>
-				<span class="card-img"><img src="{{ .Params.image }}" alt="" loading=lazy></span>
+				<span class="card-img"><img src="{{ .Params.image }}" alt=""></span>
         <section class=title-date>
           <span>
             <span class="tag-article">{{ index .Params.tags 0 }}</span>
             <span class="date">{{ .Date.Format "Jan 02, 2006" }}</span>
           </span>
-          <span class="heading-article" style="view-transition-name: t-{{ .File.ContentBaseName | urlize }}">{{ .Title }}</span>
+          <span class="heading-article">{{ .Title }}</span>
           <span class="description">{{ .Description}} </span>
           <hr>
           <span>
