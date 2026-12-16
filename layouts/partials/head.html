@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<title>{{ if .Title }}{{ .Title }} | {{ .Site.Title }}{{ else }}savar's website{{ end }}</title>
+	<title>{{ if .IsHome }}savar's website{{ else if .Title }}{{ .Title }} | {{ .Site.Title }}{{ else }}savar's website{{ end }}</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="dark">
