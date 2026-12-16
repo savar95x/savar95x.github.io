@@ -19,7 +19,7 @@ noun
 
 <img style="margin: 1rem;" class=round-image align=right src="/imgs/me/sit.jpg" />
 <p>
-My name is <span class=highlight2>Savar</span>. I graduated in Electrical Engineering from IIT Madras (batch of 2026), and I'll be joining TransUnion as a software engineer in July 2027. I have a deep passion for natural <a href="https://en.wikipedia.org/wiki/Muscle_hypertrophy">hypertrophy</a> training, am an avid <a href="https://www.gnu.org/philosophy/free-sw.en.html">free software</a> and linux enthusiast, and a cinema lover.  
+My name is <span class=highlight2>Savar</span>. I graduated in Electrical Engineering from IIT Madras in 2026. I have a deep passion for natural <a href="https://en.wikipedia.org/wiki/Muscle_hypertrophy">hypertrophy</a> training, am an avid <a href="https://www.gnu.org/philosophy/free-sw.en.html">free software</a> and linux enthusiast, and a cinema lover.  
 
 These days I mostly build small Android apps for my own daily use: <a href=/work/rivedi/>Rivedi</a>, a private journal for the films I watch, plus a music player, a clock widget, a phone away-time tracker and a football reminder app. When I'm not doing that, I'm working on this website, and I spend time trying to understand various training methodologies and philosophies in natural bodybuilding.  
 
