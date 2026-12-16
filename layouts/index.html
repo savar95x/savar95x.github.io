@@ -14,12 +14,25 @@
             <a class="ph ph-github-logo" aria-label="my github" href=https://github.com/savar95x></a>
             <a class="ph ph-read-cv-logo" aria-label="mail me" href=#></a>
             -->
-            <a class="button view-my-work" href=#writings>Read My Writing</a>
-            <a class="button get-in-touch" href=#projects>View My Work</a>
-            <a class="resume-link" target=_blank href="/savar_resume.pdf">Resume &#8599;</a>
+            <a class="button view-my-work" href=#projects>View My Work</a>
+            <a class="button get-in-touch" target=_blank href="/savar_resume.pdf">See Resume</a>
           </section>
         </section>
       </section>
+      {{ $notes := where .Site.RegularPages "Section" "notes" }}
+      {{ with first 1 $notes }}
+      <section id=latest-note class=recents>
+        <h2 class=line-heading>Latest Note</h2>
+        {{ range . }}
+        <div class="note-card">
+          <span class="note-date">{{ .Date.Format "Jan 02, 2006" }}</span>
+          <div class="note-body">{{ .Content }}</div>
+        </div>
+        {{ end }}
+        <a class="big-text" href="/notes">All notes <svg class="rarrow" width="20" height="20" viewBox="0 0 24 24" style="fill: var(--clr-gray);"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg> </a>
+      </section>
+      <br>
+      {{ end }}
       <section id=writings class=recents>
         <h2 class=line-heading>Recent Writings</h2>
         <div id=cards-article>
@@ -106,19 +119,7 @@
 #buttons {
   margin: 2rem 0 2rem 0;
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
   gap: 1rem;
-}
-.resume-link {
-  color: var(--clr-fg3);
-  font-size: 14px;
-  letter-spacing: 1px;
-  margin-left: 0.5rem;
-  transition: color 0.3s cubic-bezier(0.25, 1, 0.5, 1);
-}
-.resume-link:hover {
-  color: var(--clr-accent);
 }
 .button {
   color: var(--clr-fg);

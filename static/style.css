@@ -635,3 +635,34 @@ blockquote .by::before {
     margin-bottom: 1rem;
   }
 }
+
+/* notes */
+.note-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem 1.75rem;
+  border-radius: 10px;
+  background: var(--clr-bg-alt2);
+  border: 1px solid var(--clr-bg3);
+  box-shadow: 0 0px 10px rgba(0, 0, 0, 0.5);
+}
+.note-date {
+  font-size: 0.8rem;
+  color: var(--clr-gray);
+}
+.note-body {
+  color: var(--clr-fg1);
+  line-height: 1.6;
+}
+.note-body p { margin: 0 0 0.75rem 0; }
+.note-body p:last-child { margin-bottom: 0; }
+.note-body img { max-width: 100%; border-radius: 8px; }
+#notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+@media screen and (max-width: 600px) {
+  .note-card { padding: 1.25rem 1.25rem; }
+}
