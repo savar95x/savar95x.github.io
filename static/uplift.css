@@ -4,19 +4,11 @@
    Delete the <link> to this file in partials/head.html to roll it all back.
    ========================================================================== */
 
-/* ---------- 1. Colour: a hint of blue in the darks, clearer layers ---------- */
+/* ---------- 1. Colour ---------- */
 :root {
-  --clr-bg:      #0b0c0f;   /* page */
-  --clr-bg-alt:  #0e1013;
-  --clr-bg-alt2: #101216;   /* card */
-  --clr-bg2:     #13151a;   /* card hover */
-  --clr-bg3:     #181b21;
-  --clr-bg4:     #20242c;   /* borders */
-  --clr-bg5:     #2c313b;   /* strong borders */
-  --clr-bg-bright: var(--clr-bg5);
-  --clr-gray:    #868b95;   /* passes 4.5:1 on the page colour */
-  --clr-fg-dark: #868b95;
-  --clr-trans:   rgba(11, 12, 15, 0.82);
+  /* neutral background kept from style.css; only grey text is brightened for contrast */
+  --clr-gray:    hsl(0, 0%, 53%);
+  --clr-fg-dark: hsl(0, 0%, 53%);
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --section-gap: clamp(3rem, 6vw, 4rem);

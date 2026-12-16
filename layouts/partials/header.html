@@ -3,7 +3,6 @@
 <header>
 	<section class="home-link">
 		<a aria-label="Go to homepage" style="color: var(--clr-fg);" href=/>Savar</a>
-		{{ with site.GetPage "/now" }}{{ with .Params.status }}<a class="now-status" href="/now/" aria-label="What I'm doing now: {{ . }}"><span class="now-dot" aria-hidden="true"></span>{{ . }}</a>{{ end }}{{ end }}
 	</section>
 	<nav class="nav-links" aria-label="Main">
 		{{ $p := .RelPermalink | default "/" }}
