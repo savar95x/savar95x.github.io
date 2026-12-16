@@ -1,0 +1,60 @@
+---
+title: "~/"
+description: A startpage that I made for personal use, to be used as a home page of a browser
+date: 2024-01-08T02:38:28+05:30
+image: "/imgs/home.webp"
+icons: ph-x
+build:
+  list: never
+  render: always
+---
+<!--section id=container-->
+<div id=cards>
+	<a class="link ph-magnifying-glass" aria-label="search over search engines like github and archwiki" href="/tools/search">search</a>
+	<a class="link ph-horse" aria-label="whatsapp web" href=https://chess.com>chess</a>
+	<a class="link ph-phosphor-logo" aria-label="phosphor icons" href=https://phosphoricons.com>icons</a>
+	<a class="link ph-note" aria-label="mail" href=https://mail.google.com>mail</a>
+	<a class="link ph-whatsapp-logo" aria-label="whatsapp web" href=https://web.whatsapp.com>whatsapp</a>
+	<a class="link ph-spotify-logo" aria-label="spotify web" href=https://open.spotify.com>spotify</a>
+
+</div>
+<!--/section-->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fragment+Mono:wght@400..700&display=swap');
+a {
+	text-decoration: none;
+}
+#cards {
+	display: grid;
+	gap: min(1.5rem,3vw);
+	grid-template-columns: repeat(3, 1fr);
+}
+
+#cards a {
+	text-align: center;
+	font-size: clamp(1.25rem, 5vw, 1.5rem) ;
+	color: var(--clr-fg);
+}
+
+.link {
+	font-family: "fragment mono";
+	font-size: 1.2rem !important;
+}
+
+#cards a:hover {
+	color: var(--clr-accent);
+	text-decoration: underline;
+}
+
+#tool-container {
+	display: flex;
+	margin: auto;
+	width: 700px;
+	justify-content: center; /* horizontal centering */
+	align-items: center;     /* vertical centering */
+	height: 100vh;          /* full viewport height */
+}
+@media screen and (max-width: 1000px) { #tool-container { width: calc(100% - 6vw); } }
+
+@media screen and (max-width: 5in) { #cards { grid-template-columns: repeat(2, 1fr); } }
+</style>
