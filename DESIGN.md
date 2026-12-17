@@ -15,8 +15,9 @@ generic: personal content (name, links, intro, photo) belongs in content files o
    one shade, borders go up one shade. Nothing lifts, zooms, slides or turns blue.
 3. **CSS only.** Interactions are plain CSS transitions. JavaScript only where CSS can't
    do the job (e.g. the scrolled-header class).
-4. **One accent, used rarely.** Blue (`--clr-accent`) marks *where you are* (the nav
-   underline) and *who I am* (my name, the drop cap). It is never a hover colour.
+4. **One accent, used deliberately.** Blue (`--clr-accent`) marks *where you are* (the nav
+   underline), *who I am* (my name) and *anchors each article* (its category line and drop
+   cap), so a page is never washed out at rest. It is never a hover colour.
    Yellow highlight is only for emphasis inside articles.
 5. **Neutral greys.** The background stays neutral black, not tinted.
 
@@ -50,10 +51,11 @@ generic: personal content (name, links, intro, photo) belongs in content files o
 - Project names are lowercase (deliberate).
 - Articles use the full content width of the page (900 px container), body at 17 px with
   1.8 line height.
-- Article header: tags as plain grey text, title, italic Playfair subtitle, then
+- Article header: tags as a small blue category line, title, subtitle in the body font
+  (regular, light grey), then
   "date · read time" in plain text with the copy-link button on the right.
 - Highlights are a soft yellow marker stroke on the lower half of the text, not a block.
-- Drop cap: Playfair, about three lines tall, in the text colour.
+- Drop cap: Playfair, about three lines tall, in the accent blue.
 - Article ending: one divider, a quiet subscribe box (button styled like the home buttons),
   then Read next cards showing tag · date, title and description.
 
