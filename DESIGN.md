@@ -113,3 +113,9 @@ to `--clr-fg2` on hover.
 ## Footer
 One line, plain. Left: "© year Name" as text. Right: links in one group. All dim; hover
 brightens one step.
+
+## Borrowed from helenazhang.com and tobiasfried.com
+- Meta text (dates, tags, labels, read time, footer, secondary links) in IBM Plex Mono.
+- A row of small Phosphor icon links (GitHub, Mail, Reddit, RSS) under the home buttons.
+- Section headings carry a small Phosphor icon.
+- Intro highlights use the same yellow marker as articles.

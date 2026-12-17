@@ -7,7 +7,7 @@
         <img class=round-image src=/imgs/me/main.jpg alt="Savar, standing outdoors with his arms crossed" />
         <section>
           <h1>Hello, I'm <span class=highlight1>Savar</span>.</h1>
-          <p class=bold>A graduate of <span class="highlight3">IIT Madras</span>, in <span class="highlight2">Electrical Engineering</span>.<br>This is my corner on the web, feel free to explore around!</p>
+          <p class=bold>A graduate of <span class="marker">IIT Madras</span>, in <span class="marker">Electrical Engineering</span>.<br>This is my corner on the web, feel free to explore around!</p>
           <section id=buttons>
             <!--
             <a class="ph ph-envelope" aria-label="mail me" href=mailto:skaar513@gmail.com></a>
@@ -17,10 +17,16 @@
             <a class="button view-my-work" href=#projects>View My Work</a>
             <a class="button get-in-touch" target=_blank href="/savar_resume.pdf">See Resume</a>
           </section>
+          <nav class="icon-links" aria-label="Elsewhere">
+            <a href="https://github.com/savar95x"><span class="ph ph-github-logo" aria-hidden="true"></span>GitHub</a>
+            <a href="mailto:savar95x@gmail.com"><span class="ph ph-envelope-simple" aria-hidden="true"></span>Mail</a>
+            <a href="https://reddit.com/user/SkAAR513"><span class="ph ph-reddit-logo" aria-hidden="true"></span>Reddit</a>
+            <a href="/blog/index.xml"><span class="ph ph-rss-simple" aria-hidden="true"></span>RSS</a>
+          </nav>
         </section>
       </section>
       <section id=writings class=recents>
-        <h2 class=line-heading>Recent Writings</h2>
+        <h2 class=line-heading><span class="ph ph-pen-nib section-icon" aria-hidden="true"></span>Recent Writings</h2>
         <div id=cards-article>
           {{ $allPosts := where .Site.RegularPages "Section" "blog" }}
           {{ $mainDirPosts := where $allPosts "File.Dir" "eq" "blog/" }}
@@ -44,7 +50,7 @@
       </section>
       <br>
       <section id=projects class=recents>
-        <h2 class=line-heading>Recent Projects</h2>
+        <h2 class=line-heading><span class="ph ph-cube section-icon" aria-hidden="true"></span>Recent Projects</h2>
         <div id=cards>
           {{ $allPosts := where .Site.RegularPages "Section" "work" }}
           {{ $mainDirPosts := where $allPosts "File.Dir" "eq" "work/" }}

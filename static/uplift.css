@@ -3,6 +3,7 @@
    Same design, better colours, motion, reading and accessibility.
    Delete the <link> to this file in partials/head.html to roll it all back.
    ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap');
 
 /* ---------- 1. Colour ---------- */
 :root {
@@ -514,3 +515,34 @@ h1, .div h1 { font-size: var(--fs-page-title); font-weight: 500; color: var(--tx
   text-transform: uppercase; color: var(--tx-quiet) !important;
 }
 .tag-article, .card-article .date, .card .date { font-size: var(--fs-micro) !important; color: var(--tx-quiet) !important; }
+
+/* ---------- 23. Borrowed from helenazhang.com and tobiasfried.com ---------- */
+:root { --font-mono: "IBM Plex Mono", ui-monospace, monospace; }
+
+/* intro highlights use the article marker */
+.marker {
+  color: var(--tx-strong);
+  background: linear-gradient(transparent 58%, color-mix(in srgb, var(--clr-accent2) 30%, transparent) 58%, color-mix(in srgb, var(--clr-accent2) 30%, transparent) 92%, transparent 92%);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+
+/* icon links under the home buttons */
+.icon-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; margin-top: -0.5rem; }
+.icon-links a {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  font-family: var(--font-mono); font-size: var(--fs-micro); color: var(--tx-quiet);
+  transition: color 0.15s ease;
+}
+.icon-links a .ph { font-size: 15px; }
+.icon-links a:hover { color: var(--tx-strong); }
+
+/* small icon before section headings */
+.line-heading { display: flex; align-items: center; gap: 0.6rem; }
+.section-icon { font-size: 0.8em; color: var(--tx-quiet); }
+
+/* monospace for meta: dates, tags, labels, read time, footer, secondary links */
+.date, .tag, .tag-article, .article-meta, .small-caps-text, .read-next-label, .read-next-meta,
+.note-date, .footer-copy, .site-footer .footer-links-row a, .big-text, .copy-feedback {
+  font-family: var(--font-mono) !important; letter-spacing: 0 !important;
+}
+.small-caps-text, .read-next-label { letter-spacing: 0.06em !important; }
