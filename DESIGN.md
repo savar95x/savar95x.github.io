@@ -16,8 +16,8 @@ generic: personal content (name, links, intro, photo) belongs in content files o
 3. **CSS only.** Interactions are plain CSS transitions. JavaScript only where CSS can't
    do the job (e.g. the scrolled-header class).
 4. **One accent, used deliberately.** Blue (`--clr-accent`) marks *where you are* (the nav
-   underline), *who I am* (my name) and *anchors each article* (its first tag, link underlines and
-   list bullets), so a page is never washed out at rest. It is never a hover colour.
+   underline), *who I am* (my name) and *anchors each article* (first tag, a short blue segment on the
+   dividers, link underlines, list bullets and a small blue end mark), so a page is never washed out at rest. It is never a hover colour.
    Yellow highlight is only for emphasis inside articles.
 5. **Neutral greys.** The background stays neutral black, not tinted.
 
@@ -54,6 +54,8 @@ generic: personal content (name, links, intro, photo) belongs in content files o
 - Article header: tags as small boxes (first one blue = category, the rest grey), title,
   subtitle in the body font (regular, light grey), then "date · read time" (date brighter,
   read time dimmer) with the copy-link button on the right.
+- The opening paragraph is a lede: 1.2× size, full white. The article ends with a small
+  blue square after the last word.
 - Links in articles: white text with a thin blue underline; hover makes it solid.
 - Lists: blue bullets for the first level, grey for nested; numbered lists in grey.
 - Article images: full width, 8 px radius, hairline border, lazy-loaded. Clicking opens the

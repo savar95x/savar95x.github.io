@@ -371,3 +371,20 @@ h1.article-title { margin: 0.5rem 0 0.75rem; }
 @media (pointer: coarse) { .heading-anchor { opacity: 0.6; } }
 .copy-wrapper.active .copy-btn:not(.done) .icon-link { opacity: 1; transform: none; }
 .copy-wrapper.active .copy-btn:not(.done) .icon-check { opacity: 0; }
+
+/* ---------- 18. Article anchors: accent rule, lede, end mark ---------- */
+/* the divider under the meta row and the one at the end start with a short blue segment */
+hr.article-rule, hr.article-end-rule {
+  border: 0; height: 1px;
+  background: linear-gradient(to right, var(--clr-accent) 0 40px, var(--clr-bg3) 40px);
+}
+/* the opening paragraph is a lede: a step larger and brighter */
+.prose > p:first-of-type {
+  font-size: 1.2em; line-height: 1.7; color: var(--clr-fg);
+}
+/* a small blue square closes the article */
+.prose > p:last-of-type::after {
+  content: ''; display: inline-block; width: 0.45em; height: 0.45em;
+  margin-left: 0.4em; background: var(--clr-accent); border-radius: 1px;
+  vertical-align: 0.05em;
+}
