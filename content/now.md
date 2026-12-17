@@ -18,6 +18,10 @@ draft: false
 ## Learning
 - How LLMs work, through Anthropic's material
 - Training methodologies and philosophies in natural bodybuilding
+- Football, from scratch
+- Kotlin
+- Football, as a beginner
+- Kotlin, by reading through the code of my own apps
 
 ## Reading and watching
 - Rick and Morty
