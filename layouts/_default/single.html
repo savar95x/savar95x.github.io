@@ -7,22 +7,14 @@
 	<a class="dim-text big-text" style="color: var(--clr-fg);" href=../> <svg class="larrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 6 9 12 15 18"></polyline></svg> Back to Blog</a>
 	<div>
                 {{ with .Params.tags }}
-                <section class=tags>
-                  {{ range . }}
-                  <span class=tag>{{ . }}</span> 
-                  {{ end }}
-                </section>
+                <span class="article-kicker">{{ delimit . " · " }}</span>
                 {{ end }}
-		<h1 style="margin-bottom: 0.5rem">{{ .Title }}</h1>
+		<h1 class="article-title">{{ .Title }}</h1>
       {{ with .Description }}
-      <span class="small-caps-text">{{ . }}</span>
-      <br>
-      <br>
+      <p class="article-dek">{{ . }}</p>
       {{ end }}
-      <br>
-    <span class="article-meta small-text" style="display: flex; gap: 1.25rem; color: var(--clr-gray);">
-      <span class=article-date><span style="margin-right: 0.25rem;" class="ph ph-calendar-blank"></span> {{ .Date.Format "Jan 02, 2006" }}</span>
-      <span class=article-time><span style="margin-right: 0.25rem;" class="ph ph-clock"></span> {{ .Params.time }}</span>
+    <span class="article-meta small-text">
+      <span class=article-date>{{ .Date.Format "Jan 02, 2006" }}{{ with .Params.time }} · {{ . }}{{ end }}</span>
 
       <div class="copy-wrapper">
         <span class="copy-feedback">Link Copied!</span>
@@ -34,27 +26,16 @@
         </button>
       </div>
     </span>
-    <hr style="margin-top: 1rem;">
+    <hr class="article-rule">
 	</div>
-  <br>
 	<div class="prose">{{ .Content }}</div>
 	<!--i>This page was last edited on {{ .Lastmod.Format "02 Jan 2006 at 03:04 pm" }}</i-->
-  <br>
-  <br>
-  <hr>
-  <br>
-  <br>
+  <hr class="article-end-rule">
   <span class=subscribe>
     <span class=left><span class=heading-article>Thanks for reading!</span><span class=text>If you enjoyed this article, I have an RSS feed you might want to subscribe to.</span></span>
     <a href=/blog/index.xml class=button>Subscribe</a>
   </span>
-  <br>
-  <br>
-  <hr>
-  <br>
-  <span class="small-caps-text">Read Next</span>
-  <br>
-  <br>
+  <span class="small-caps-text read-next-label">Read Next</span>
   <span class="read-next-articles">
 {{ $prev := .PrevInSection }}
 {{ $next := .NextInSection }}
@@ -72,10 +53,10 @@
 {{ end }}
 
 {{ with $prev }}
-<a href="{{ .RelPermalink }}" class="read-next-article"><span class=heading-article>{{ .Title}}</span><br><span style="color: var(--clr-gray);" class="small-text"> {{ .Description }}. </span></a>
+<a href="{{ .RelPermalink }}" class="read-next-article"><span class="read-next-meta">{{ with .Params.tags }}{{ index . 0 }} · {{ end }}{{ .Date.Format "Jan 02, 2006" }}</span><span class=heading-article>{{ .Title}}</span><span class="small-text read-next-desc">{{ .Description }}</span></a>
 {{ end }}
 {{ with $next }}
-<a href="{{ .RelPermalink }}" class="read-next-article"><span class=heading-article>{{ .Title}}</span><br><span style="color: var(--clr-gray);" class="small-text"> {{ .Description }}. </span></a>
+<a href="{{ .RelPermalink }}" class="read-next-article"><span class="read-next-meta">{{ with .Params.tags }}{{ index . 0 }} · {{ end }}{{ .Date.Format "Jan 02, 2006" }}</span><span class=heading-article>{{ .Title}}</span><span class="small-text read-next-desc">{{ .Description }}</span></a>
 {{ end }}
   </span>
 </section>

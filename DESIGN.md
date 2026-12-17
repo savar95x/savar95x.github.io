@@ -48,7 +48,14 @@ generic: personal content (name, links, intro, photo) belongs in content files o
 ## Type
 - Headings: Playfair Display. Body: IBM Plex Sans.
 - Project names are lowercase (deliberate).
-- Articles use the full content width of the page (900 px container).
+- Articles use the full content width of the page (900 px container), body at 17 px with
+  1.8 line height.
+- Article header: tags as plain grey text, title, italic Playfair subtitle, then
+  "date · read time" in plain text with the copy-link button on the right.
+- Highlights are a soft yellow marker stroke on the lower half of the text, not a block.
+- Drop cap: Playfair, about three lines tall, in the text colour.
+- Article ending: one divider, a quiet subscribe box (button styled like the home buttons),
+  then Read next cards showing tag · date, title and description.
 
 ## Icons
 Thin line icons (Phosphor style, ~1.75 px stroke), 16–18 px, in `--clr-gray`, brightening
