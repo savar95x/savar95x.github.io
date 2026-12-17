@@ -102,7 +102,7 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .card:hover .tag { border-color: var(--clr-bg5); }
 
 /* ---------- 6. Reading: article typography, TOC, progress ---------- */
-.prose { font-size: 1.0625rem; }
+.prose { font-size: 1.125rem; }
 .prose p, .prose li { line-height: 1.75; color: var(--clr-fg1); }
 .prose p { margin: 0 0 1.3em 0; }
 .prose h2 { margin: 2.6em 0 0.8em; }
@@ -204,7 +204,7 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 /* ---------- 12. Read next ---------- */
 .read-next-articles { gap: 0.75rem; margin-top: 1rem; }
 .read-next-article {
-  padding: 2rem 2rem; border-radius: 8px;
+  padding: 2.5rem 2.25rem; border-radius: 8px;
   background: var(--clr-bg-alt2); border: 1px solid var(--clr-bg3);
   display: flex; flex-direction: column; gap: 0.4rem;
   transition: background-color 0.15s ease, border-color 0.15s ease;
@@ -378,13 +378,59 @@ hr.article-rule, hr.article-end-rule {
   border: 0; height: 1px;
   background: linear-gradient(to right, var(--clr-accent) 0 40px, var(--clr-bg3) 40px);
 }
-/* the opening paragraph is a lede: a step larger and brighter */
-.prose > p:first-of-type {
-  font-size: 1.2em; line-height: 1.7; color: var(--clr-fg);
+
+/* ---------- 19. Tables ---------- */
+.prose .table-wrap {
+  margin: 1.75rem 0; overflow-x: auto;
+  border: 1px solid var(--clr-bg4); border-radius: 10px; background: var(--clr-bg-alt2);
 }
-/* a small blue square closes the article */
-.prose > p:last-of-type::after {
-  content: ''; display: inline-block; width: 0.45em; height: 0.45em;
-  margin-left: 0.4em; background: var(--clr-accent); border-radius: 1px;
-  vertical-align: 0.05em;
+.prose .table-wrap table {
+  margin: 0; width: 100%; min-width: 32rem; border-collapse: separate; border-spacing: 0;
+  table-layout: fixed; font-size: 0.95rem;
 }
+.prose .table-wrap th {
+  border: 0; border-bottom: 1px solid var(--clr-bg4); background: var(--clr-bg2);
+  text-align: left; padding: 0.85rem 1.1rem; font-weight: 600; font-size: 0.75rem;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--clr-fg2);
+}
+.prose .table-wrap th strong { font-weight: 700; color: var(--clr-fg); }
+.prose .table-wrap td {
+  border: 0; border-bottom: 1px solid var(--clr-bg3); padding: 0.8rem 1.1rem; color: var(--clr-fg1);
+}
+.prose .table-wrap td + td, .prose .table-wrap th + th { border-left: 1px solid var(--clr-bg3); }
+.prose .table-wrap tbody tr:last-child td { border-bottom: 0; }
+.prose .table-wrap td::before { content: none !important; }
+
+/* ---------- 20. Video cards ---------- */
+#cards-content { gap: 14px; margin: 1.5rem 0 2rem; }
+.card-content {
+  border: 1px solid var(--clr-bg3) !important; background: var(--clr-bg-alt2) !important;
+  border-radius: 10px !important; overflow: hidden;
+  transition: border-color 0.15s ease, background-color 0.15s ease !important;
+}
+.card-content:hover { border-color: var(--clr-bg5) !important; background: var(--clr-bg2) !important; }
+.card-content .youtube-lite {
+  height: auto !important; padding: 0 !important; aspect-ratio: 16 / 9; width: 100%;
+  box-shadow: none; border-bottom: 1px solid var(--clr-bg3);
+}
+.card-content .youtube-lite img, .card-content:hover .youtube-lite img {
+  filter: saturate(0.85) !important; opacity: 1 !important; transform: none !important;
+  border-radius: 0 !important; border: 0 !important;
+}
+.youtube-lite .play-btn {
+  width: 46px !important; height: 46px !important; border-radius: 50% !important;
+  background: rgba(12, 12, 12, 0.72) !important; border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease !important;
+}
+.youtube-lite:hover .play-btn { background: rgba(12, 12, 12, 0.88) !important; border-color: rgba(255, 255, 255, 0.28) !important; }
+.youtube-lite .play-btn svg { width: 24px !important; height: 24px !important; margin-left: 2px; }
+.card-text { margin: 1.25rem 1.25rem 1.4rem !important; gap: 0.4rem !important; }
+.card-text .tags { margin: 0 0 0.2rem; }
+.card-text .tag { font-size: 0.72rem; padding: 0.15rem 0.5rem; border-radius: 4px; }
+.card-text .heading-content { font-size: 1.05rem !important; }
+.desc-content { color: var(--clr-gray) !important; font-size: 0.875rem !important; }
+@media screen and (max-width: 860px) { #cards-content { grid-template-columns: repeat(2, 1fr) !important; } }
+@media screen and (max-width: 520px) { #cards-content { grid-template-columns: 1fr !important; } }
+
+/* note boxes keep their blue tint (an accent anchor); just tidier spacing */
+.note-box { border-radius: 8px !important; padding: 1rem 1.25rem !important; margin: 1.5rem 0 !important; line-height: 1.7; }

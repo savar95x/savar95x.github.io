@@ -17,7 +17,7 @@ generic: personal content (name, links, intro, photo) belongs in content files o
    do the job (e.g. the scrolled-header class).
 4. **One accent, used deliberately.** Blue (`--clr-accent`) marks *where you are* (the nav
    underline), *who I am* (my name) and *anchors each article* (first tag, a short blue segment on the
-   dividers, link underlines, list bullets and a small blue end mark), so a page is never washed out at rest. It is never a hover colour.
+   dividers, link underlines, list bullets and note boxes), so a page is never washed out at rest. It is never a hover colour.
    Yellow highlight is only for emphasis inside articles.
 5. **Neutral greys.** The background stays neutral black, not tinted.
 
@@ -49,23 +49,24 @@ generic: personal content (name, links, intro, photo) belongs in content files o
 ## Type
 - Headings: Playfair Display. Body: IBM Plex Sans.
 - Project names are lowercase (deliberate).
-- Articles use the full content width of the page (900 px container), body at 17 px with
-  1.8 line height.
+- Articles use the full content width of the page (900 px container), body at 18 px with
+  1.8 line height; every paragraph the same size.
 - Article header: tags as small boxes (first one blue = category, the rest grey), title,
   subtitle in the body font (regular, light grey), then "date · read time" (date brighter,
   read time dimmer) with the copy-link button on the right.
-- The opening paragraph is a lede: 1.2× size, full white. The article ends with a small
-  blue square after the last word.
 - Links in articles: white text with a thin blue underline; hover makes it solid.
 - Lists: blue bullets for the first level, grey for nested; numbered lists in grey.
 - Article images: full width, 8 px radius, hairline border, lazy-loaded. Clicking opens the
   image whole on a dark backdrop (click or Esc to close). Captions sit under the image,
   left-aligned, small grey.
-- Sharing: two quiet buttons by the date. Link button copies the link (on phones it opens
-  the system share sheet); the "T" button copies "Title — link". Only the used button
-  shows a check, with a small blue label for 1.8 s.
+- Sharing: one quiet link button by the date. It copies the link (on phones it opens the
+  system share sheet) and shows a check with a small blue label for 1.8 s.
 - Section links: headings show a dim "#" on hover; clicking it copies a link to that
   section and turns the # blue briefly.
+- Tables: in a rounded bordered box that scrolls sideways on phones; small uppercase grey
+  header row; hairline row and column lines; no icons in cells.
+- Videos: cards with a 16:9 thumbnail, a small dark round play button, then tag, title and
+  description. 3 per row, 2 on tablets, 1 on phones. Thumbnails never open the image viewer.
 - Every article-like page (posts, guide sub-pages) uses the shared `article-header` and
   `read-next` partials, so they always look the same.
 - Highlights are a soft yellow marker stroke on the lower half of the text, not a block.

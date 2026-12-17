@@ -1,6 +1,6 @@
 // Click an article image to see it whole; click anywhere or press Esc to close.
 (() => {
-  const imgs = [...document.querySelectorAll('.prose img')].filter((i) => !i.closest('a'));
+  const imgs = [...document.querySelectorAll('.prose img')].filter((i) => !i.closest('a, .youtube-lite, .card-content'));
   if (!imgs.length || !window.HTMLDialogElement) return;
   const box = document.createElement('dialog');
   box.className = 'lightbox';
