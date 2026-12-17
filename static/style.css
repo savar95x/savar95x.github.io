@@ -3,7 +3,6 @@
 /*@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&display=swap');*/
 /*removes the unattractive defaults*/
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 input{outline:none;border:none;} button{border:none;}
 li::marker {
   color: var(--clr-accent); /* Reddish color */

@@ -3,7 +3,6 @@
    Same design, better colours, motion, reading and accessibility.
    Delete the <link> to this file in partials/head.html to roll it all back.
    ========================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap');
 
 /* ---------- 1. Colour ---------- */
 :root {

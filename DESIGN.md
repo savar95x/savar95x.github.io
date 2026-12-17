@@ -119,3 +119,10 @@ brightens one step.
 - A row of small Phosphor icon links (GitHub, Mail, Reddit, RSS) under the home buttons.
 - Section headings carry a small Phosphor icon.
 - Intro highlights use the same yellow marker as articles.
+
+## Fonts and icons are self-hosted
+All fonts live in `static/fonts/` as Latin-subset woff2 files (Playfair Display, IBM Plex
+Sans, IBM Plex Mono), declared in `static/fonts/fonts.css`; the two main ones are preloaded.
+Phosphor icons (regular, bold, fill) live in `static/fonts/phosphor/` and load without
+blocking the page; a weight's font file only downloads on pages that use it. No request
+goes to Google Fonts or unpkg.
