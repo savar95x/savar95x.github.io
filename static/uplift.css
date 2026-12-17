@@ -19,7 +19,13 @@
   --card-shadow: 0 10px 28px -14px rgba(0, 0, 0, 0.75);
 
   /* neutral background kept from style.css; only grey text is brightened for contrast */
-  --clr-gray:    hsl(0, 0%, 53%);
+  /* text tones raised with the lifted background so text stays crisp */
+  --clr-fg:      hsl(0, 0%, 95%);   /* strong: headings, titles */
+  --clr-white:   hsl(0, 0%, 95%);
+  --clr-fg1:     hsl(0, 0%, 82%);   /* body */
+  --clr-fg2:     hsl(0, 0%, 68%);   /* muted */
+  --clr-fg3:     hsl(0, 0%, 60%);
+  --clr-gray:    hsl(0, 0%, 56%);   /* quiet */
   --clr-fg-dark: hsl(0, 0%, 53%);
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -477,7 +483,13 @@ h1, .div h1 { font-size: var(--fs-page-title); font-weight: 500; color: var(--tx
   font-size: var(--fs-body); color: var(--tx-body); font-weight: 400;
 }
 .div p .highlight2, .div p .highlight3 { font-weight: 500; }
-.article-dek { font-size: var(--fs-body) !important; color: var(--tx-muted) !important; }
+/* article subtitle: a small tracked uppercase line, stylised but quiet */
+.article-dek {
+  font-family: var(--font-family) !important; font-style: normal !important;
+  font-size: 0.8125rem !important; font-weight: 500 !important; line-height: 1.6 !important;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--tx-muted) !important;
+  margin: 0 0 1.75rem !important;
+}
 
 /* descriptions */
 .card .description, .card-article .description, .read-next-desc, .desc-content {

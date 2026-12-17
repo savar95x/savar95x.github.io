@@ -30,7 +30,7 @@ generic: personal content (name, links, intro, photo) belongs in content files o
 | Hairlines | `--clr-bg3` (12%) |
 | Borders | `--clr-bg4` (16%) |
 | Strong borders | `--clr-bg5` (20%) |
-| Text | `--clr-fg` 90% · `--clr-fg1` 75% · `--clr-fg2` 65% · `--clr-fg3` 55% · `--clr-gray` 53% |
+| Text | strong `--clr-fg` 95% · body `--clr-fg1` 82% · muted `--clr-fg2` 68% · `--clr-fg3` 60% · quiet `--clr-gray` 56% |
 
 ## Motion
 - Duration **150 ms** for colour, background and border changes, `ease`. Nothing longer
@@ -73,7 +73,7 @@ Playfair 500; my name Playfair 600 italic.
 - Articles use the full content width of the page (900 px container), body at 18 px with
   1.8 line height; every paragraph the same size.
 - Article header: tags as small boxes (first one blue = category, the rest grey), title,
-  subtitle in the body font (regular, light grey), then "date · read time" (date brighter,
+  subtitle as a small tracked uppercase line (13 px, muted), then "date · read time" (date brighter,
   read time dimmer) with the copy-link button on the right.
 - Links in articles: white text with a thin blue underline; hover makes it solid.
 - Lists: blue bullets for the first level, grey for nested; numbered lists in grey.
