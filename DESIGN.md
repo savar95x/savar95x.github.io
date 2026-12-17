@@ -113,3 +113,13 @@ to `--clr-fg2` on hover.
 ## Footer
 One line, plain. Left: "© year Name" as text. Right: links in one group. All dim; hover
 brightens one step.
+
+## Inspiration notes (branch `inspired`)
+- Hero: one statement in two tones, as on andersnoren.se; the name sits in an inverted box,
+  as on tobiasfried.com; key words carry the article marker.
+- Meta text in IBM Plex Mono (dates, tags, labels, read time, footer, secondary links), after
+  helenazhang.com.
+- Section headings carry a small Phosphor icon.
+- Card images are always greyscale and never change on hover.
+- Recent Projects is a loose pile of slightly rotated cards that straighten on hover
+  (transform only; a plain grid below 900 px).

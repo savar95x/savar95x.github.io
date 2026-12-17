@@ -3,6 +3,7 @@
    Same design, better colours, motion, reading and accessibility.
    Delete the <link> to this file in partials/head.html to roll it all back.
    ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap');
 
 /* ---------- 1. Colour ---------- */
 :root {
@@ -514,3 +515,77 @@ h1, .div h1 { font-size: var(--fs-page-title); font-weight: 500; color: var(--tx
   text-transform: uppercase; color: var(--tx-quiet) !important;
 }
 .tag-article, .card-article .date, .card .date { font-size: var(--fs-micro) !important; color: var(--tx-quiet) !important; }
+
+/* ======================================================================
+   23. "inspired": ideas from andersnoren.se, helenazhang.com, tobiasfried.com
+   ====================================================================== */
+:root { --font-mono: "IBM Plex Mono", ui-monospace, monospace; }
+
+/* hero statement: one confident sentence, two tones (Anders), name in a box (Tobias) */
+.hero-statement {
+  font-family: var(--font-family) !important; font-weight: 500 !important;
+  font-size: clamp(1.4rem, 2.6vw, 2.2rem) !important; line-height: 1.3 !important;
+  letter-spacing: -0.015em; margin: 0 0 0.5rem; max-width: 34rem;
+}
+.hero-strong { color: var(--tx-strong); }
+.hero-soft { color: var(--clr-fg2); }
+.name-box {
+  background: var(--clr-fg); color: var(--clr-bg);
+  padding: 0 0.18em; margin: 0 0.02em; border-radius: 2px;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+.marker {
+  color: var(--tx-strong);
+  background: linear-gradient(transparent 58%, color-mix(in srgb, var(--clr-accent2) 30%, transparent) 58%, color-mix(in srgb, var(--clr-accent2) 30%, transparent) 92%, transparent 92%);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+}
+
+/* icon links under the buttons (Tobias) */
+.icon-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; margin-top: -0.5rem; }
+.icon-links a {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  font-family: var(--font-mono); font-size: var(--fs-micro); color: var(--tx-quiet);
+  transition: color 0.15s ease;
+}
+.icon-links a .ph { font-size: 15px; }
+.icon-links a:hover { color: var(--tx-strong); }
+
+/* section labels get a small icon (Helena) */
+.line-heading { display: flex; align-items: center; gap: 0.6rem; }
+.section-icon { font-size: 0.8em; color: var(--tx-quiet); }
+
+/* monospace for meta (Helena): dates, tags, labels, read time, footer, secondary links */
+.date, .tag, .tag-article, .article-meta, .small-caps-text, .read-next-label, .read-next-meta,
+.note-date, .footer-copy, .site-footer .footer-links-row a, .big-text, .copy-feedback {
+  font-family: var(--font-mono) !important; letter-spacing: 0 !important;
+}
+.small-caps-text, .read-next-label { letter-spacing: 0.06em !important; }
+
+/* greyscale card images, done consistently (Helena): always mono, never flips on hover */
+.card-img img, .card-article img, .card-article:hover img {
+  filter: grayscale(100%) contrast(1.06) brightness(0.92) !important;
+}
+
+/* project pile (Tobias): a loose hand of cards that straighten when you point at one.
+   Transform-only, so it costs nothing; plain grid below 900px. */
+@media screen and (min-width: 900px) {
+  #cards.card-pile {
+    display: flex !important; grid-template-columns: none !important;
+    gap: 0 !important; padding: 0.75rem 0 1rem; align-items: stretch;
+  }
+  #cards.card-pile > .card {
+    flex: 1 1 0; min-width: 0; margin-left: -18px; position: relative;
+    box-shadow: 0 14px 30px -16px rgba(0, 0, 0, 0.85);
+    transition: transform 0.2s ease, border-color 0.15s ease, background-color 0.15s ease !important;
+  }
+  #cards.card-pile > .card:first-child { margin-left: 0; }
+  #cards.card-pile > .card:nth-child(1) { transform: rotate(-2.2deg); z-index: 1; }
+  #cards.card-pile > .card:nth-child(2) { transform: rotate(1.4deg) translateY(6px); z-index: 2; }
+  #cards.card-pile > .card:nth-child(3) { transform: rotate(-1deg); z-index: 3; }
+  #cards.card-pile > .card:nth-child(4) { transform: rotate(2deg) translateY(4px); z-index: 4; }
+  #cards.card-pile > .card:hover, #cards.card-pile > .card:focus-visible {
+    transform: rotate(0deg) translateY(-6px); z-index: 10;
+  }
+  #cards.card-pile .title-date { padding: 1.75rem 1.5rem !important; }
+  #cards.card-pile .arrow-icon { top: 1.5rem; right: 1.5rem; }
+}
