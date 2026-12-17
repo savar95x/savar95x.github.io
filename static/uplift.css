@@ -166,7 +166,7 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 
 /* ---------- 10. Quiet hovers: brighten, don't recolour ---------- */
 .big-text, .dim-text.big-text { transition: color 0.15s ease; }
-.recents .big-text, .dim-text.big-text { color: var(--clr-fg2) !important; }
+.recents .big-text, .dim-text.big-text { color: var(--clr-gray) !important; }
 .big-text:hover, .dim-text.big-text:hover { color: var(--clr-fg) !important; }
 /* "All posts ›" and "‹ Back to …": text brightens and the caret steps 2px. CSS only. */
 .big-text { gap: 0.3rem; position: relative; }
@@ -442,3 +442,63 @@ p, li, .description, .desc-content, .note-body, .div p {
   line-height: 1.75;
 }
 h1, h2, h3, h4 { line-height: 1.25; }
+
+/* ---------- 22. Type scale and text hierarchy ----------
+   One scale for every page. Hierarchy comes from size and colour first, weight last:
+   sans text is 400 except project names (500); headings are Playfair 500.
+   Tones: strong (headings, titles) > body (running text) > muted (descriptions)
+          > quiet (meta, labels, secondary links). */
+:root {
+  --fs-page-title: 2.5rem;    /* page titles, hero */
+  --fs-section: 1.625rem;     /* section headings, h2 in articles */
+  --fs-card-title: 1.25rem;   /* card titles */
+  --fs-body: 1.125rem;        /* all running text, every page */
+  --fs-desc: 0.9375rem;       /* card descriptions, read next */
+  --fs-small: 0.875rem;       /* nav, buttons, secondary links, article meta */
+  --fs-micro: 0.8125rem;      /* tags, card dates, footer, labels */
+  --tx-strong: var(--clr-fg);
+  --tx-body: var(--clr-fg1);
+  --tx-muted: var(--clr-fg2);
+  --tx-quiet: var(--clr-gray);
+}
+
+/* titles */
+h1, .div h1 { font-size: var(--fs-page-title); font-weight: 500; color: var(--tx-strong); }
+.line-heading, .prose h2 { font-size: var(--fs-section) !important; font-weight: 500; color: var(--tx-strong); }
+.prose h3 { font-size: 1.25rem; font-weight: 500; }
+.card-article .heading-article, .read-next-article .heading-article {
+  font-size: var(--fs-card-title) !important; font-weight: 500; color: var(--tx-strong);
+}
+.card .heading { font-size: 1.125rem !important; font-weight: 500 !important; color: var(--tx-strong); }
+
+/* running text: same size and tone on every page */
+.div p, .div p.bold, #wrapper > .description, #wrapper > .description p,
+#container > p, #container .about p, .prose p, .prose li, .note-body {
+  font-size: var(--fs-body); color: var(--tx-body); font-weight: 400;
+}
+.div p .highlight2, .div p .highlight3 { font-weight: 500; }
+.article-dek { font-size: var(--fs-body) !important; color: var(--tx-muted) !important; }
+
+/* descriptions */
+.card .description, .card-article .description, .read-next-desc, .desc-content {
+  font-size: var(--fs-desc) !important; color: var(--tx-muted) !important; font-weight: 400;
+}
+
+/* small: nav, buttons, secondary links, article meta */
+.nav-links > a { font-size: var(--fs-small); font-weight: 400; }
+.nav-links > a.nav-link-active { color: var(--tx-strong); }
+.button { font-size: var(--fs-small) !important; font-weight: 400; }
+.big-text, .dim-text.big-text {
+  font-size: var(--fs-small) !important; font-weight: 400 !important; color: var(--tx-quiet) !important;
+}
+.big-text:hover, .dim-text.big-text:hover { color: var(--tx-strong) !important; }
+.article-meta { font-size: var(--fs-small); }
+
+/* micro: tags, card dates, labels, footer */
+.tag, .card-article .small-text, .card .small-text, .read-next-meta, .note-date,
+.footer-copy, .site-footer .footer-links-row a { font-size: var(--fs-micro) !important; }
+.small-caps-text, .read-next-label {
+  font-size: 0.75rem !important; font-weight: 500 !important; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--tx-quiet) !important;
+}
+.tag-article, .card-article .date, .card .date { font-size: var(--fs-micro) !important; color: var(--tx-quiet) !important; }

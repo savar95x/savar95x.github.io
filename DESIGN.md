@@ -47,6 +47,25 @@ generic: personal content (name, links, intro, photo) belongs in content files o
   never change on hover. The profile photo is the one exception (grey → colour on hover).
 
 ## Type
+Hierarchy comes from **size and colour first, weight last** (inspired by andersnoren.se,
+where everything is regular weight). One scale on every page (tokens in `uplift.css`):
+
+| Token | Size | Used for |
+|---|---|---|
+| `--fs-page-title` | 2.5rem | page titles, hero |
+| `--fs-section` | 1.625rem | section headings, h2 in articles |
+| `--fs-card-title` | 1.25rem | card titles (Playfair); project names 1.125rem sans |
+| `--fs-body` | 1.125rem | all running text on every page |
+| `--fs-desc` | 0.9375rem | card descriptions, read next |
+| `--fs-small` | 0.875rem | nav, buttons, secondary links ("All posts", "Back to"), article meta |
+| `--fs-micro` | 0.8125rem | tags, card dates, footer; uppercase labels at 0.75rem |
+
+Four tones: **strong** (headings, titles, active nav) > **body** (running text) >
+**muted** (descriptions, subtitles) > **quiet** (meta, labels, secondary links).
+A secondary link must never be louder than the description above it.
+Weights: sans 400 everywhere, 500 only for project names and highlights; headings
+Playfair 500; my name Playfair 600 italic.
+
 - Headings: Playfair Display. Body: IBM Plex Sans.
 - Project names are lowercase (deliberate).
 - Line height: 1.75 for all running text on every page (paragraphs, list items, card
