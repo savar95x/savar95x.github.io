@@ -115,11 +115,11 @@ One line, plain. Left: "© year Name" as text. Right: links in one group. All di
 brightens one step.
 
 ## Inspiration notes (branch `inspired`)
-- Hero: one statement in two tones, as on andersnoren.se; the name sits in an inverted box,
-  as on tobiasfried.com; key words carry the article marker.
+- Hero: a short two-tone statement in regular weight (greeting bright, degree soft), as on
+  andersnoren.se; key words carry the article marker; one smaller line below.
 - Meta text in IBM Plex Mono (dates, tags, labels, read time, footer, secondary links), after
   helenazhang.com.
 - Section headings carry a small Phosphor icon.
 - Card images are always greyscale and never change on hover.
-- Recent Projects is a loose pile of slightly rotated cards that straighten on hover
-  (transform only; a plain grid below 900 px).
+- Recent Projects: the 2-column grid with each card tilted under a degree, straightening on
+  hover (transform only; flat below 900 px).
