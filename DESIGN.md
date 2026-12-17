@@ -69,7 +69,7 @@ generic: personal content (name, links, intro, photo) belongs in content files o
   header row; hairline row and column lines; no icons in cells.
 - Videos: cards with a 16:9 thumbnail, a small dark round play button, then tag, title and
   description. 3 per row, 2 on tablets, 1 on phones. Thumbnails never open the image viewer.
-- Every article-like page (posts, guide sub-pages) uses the shared `article-header` and
+- Every article-like page (posts, guide sub-pages, project write-ups) uses the shared `article-header` and
   `read-next` partials, so they always look the same.
 - Highlights are a soft yellow marker stroke on the lower half of the text, not a block.
 - Article ending: one divider, a quiet subscribe box (neutral, home-button shape),
