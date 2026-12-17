@@ -434,3 +434,11 @@ hr.article-rule, hr.article-end-rule {
 
 /* note boxes keep their blue tint (an accent anchor); just tidier spacing */
 .note-box { border-radius: 8px !important; padding: 1rem 1.25rem !important; margin: 1.5rem 0 !important; line-height: 1.7; }
+
+/* ---------- 21. Line height: one rhythm for all running text ---------- */
+/* Paragraph-like text everywhere uses the article line height; headings and UI labels
+   (nav, buttons, tags, dates) stay tight. */
+p, li, .description, .desc-content, .note-body, .div p {
+  line-height: 1.75;
+}
+h1, h2, h3, h4 { line-height: 1.25; }

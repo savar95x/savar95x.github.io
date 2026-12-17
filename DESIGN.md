@@ -49,6 +49,8 @@ generic: personal content (name, links, intro, photo) belongs in content files o
 ## Type
 - Headings: Playfair Display. Body: IBM Plex Sans.
 - Project names are lowercase (deliberate).
+- Line height: 1.75 for all running text on every page (paragraphs, list items, card
+  descriptions, notes); 1.25 for headings; UI labels (nav, buttons, tags, dates) stay tight.
 - Articles use the full content width of the page (900 px container), body at 18 px with
   1.8 line height; every paragraph the same size.
 - Article header: tags as small boxes (first one blue = category, the rest grey), title,
