@@ -545,3 +545,8 @@ h1, .div h1 { font-size: var(--fs-page-title); font-weight: 500; color: var(--tx
   font-family: var(--font-mono) !important; letter-spacing: 0 !important;
 }
 .small-caps-text, .read-next-label { letter-spacing: 0.06em !important; }
+/* icons in flex rows sit on the centre line, not 4px low (style.css nudges every .ph down) */
+.icon-links .ph, .section-icon, .arrow-icon .ph {
+  position: static; top: auto; display: block; line-height: 1;
+}
+.icon-links .ph { transform: translateY(-1px); }
