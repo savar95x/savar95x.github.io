@@ -9,8 +9,12 @@
       <p class="article-dek">{{ . }}</p>
       {{ end }}
     <span class="article-meta small-text">
+      {{ if eq .Layout "now" }}
+      <span class=article-time>Updated</span><time class=article-date datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "Jan 02, 2006" }}</time>
+      {{ else }}
       <time class=article-date datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 02, 2006" }}</time>
       {{ with .Params.time }}<span class="meta-dot" aria-hidden="true"></span><span class=article-time>{{ . }}</span>{{ end }}
+      {{ end }}
 
       {{ partial "share.html" . }}
     </span>

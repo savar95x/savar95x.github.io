@@ -6,36 +6,9 @@
 <section id=container>
 	<a class="dim-text big-text" style="color: var(--clr-fg);" href=/> <svg class="larrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 6 9 12 15 18"></polyline></svg> Back to Home</a>
 	<div>
-                {{ with .Params.tags }}
-                <section class=tags>
-                  {{ range . }}
-                  <span class=tag>{{ . }}</span> 
-                  {{ end }}
-                </section>
-                {{ end }}
-		<h1 style="margin-bottom: 0.5rem">{{ .Title }}</h1>
-      {{ with .Description }}
-      <span class="small-caps-text">{{ . }}</span>
-      <br>
-      <br>
-      {{ end }}
-      <br>
-    <span class="article-meta small-text" style="display: flex; gap: 1.25rem; color: var(--clr-gray);">
-      <span class=article-date><span style="margin-right: 0.25rem;" class="ph ph-calendar-blank"></span> Updated {{ .Lastmod.Format "Jan 02, 2006" }}</span>
-
-
-      {{ partial "share.html" . }}
-    </span>
-    <hr style="margin-top: 1rem;">
+                {{ partial "article-header.html" . }}
 	</div>
-  <br>
 	<div class="prose">{{ .Content }}</div>
-	<!--i>This page was last edited on {{ .Lastmod.Format "02 Jan 2006 at 03:04 pm" }}</i-->
-  <br>
-  <br>
-  <hr>
-  <br>
-  <br>
 </section>
 </main>
 	{{ partial "footer" . }}

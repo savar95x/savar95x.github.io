@@ -111,7 +111,7 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .prose { font-size: 1.125rem; }
 .prose p, .prose li { line-height: 1.75; color: var(--clr-fg1); }
 .prose p { margin: 0 0 1.3em 0; }
-.prose h2 { margin: 2.6em 0 0.8em; }
+.prose h2 { margin: 2em 0 0.6em; }
 .prose h3 { margin: 2em 0 0.6em; }
 .prose ul, .prose ol { padding-left: 1.25rem; margin: 0 0 1.3em 0; }
 .prose li + li { margin-top: 0.35em; }
@@ -550,3 +550,14 @@ h1, .div h1 { font-size: var(--fs-page-title); font-weight: 500; color: var(--tx
   position: static; top: auto; display: block; line-height: 1;
 }
 .icon-links .ph { transform: translateY(-1px); }
+
+/* ---------- 24. Article header spacing ---------- */
+.article-tags { margin: 2.5rem 0 1.25rem !important; }
+h1.article-title { margin: 0 0 0.6rem !important; }
+.article-dek { margin: 0 0 2.25rem !important; }
+.article-meta { margin: 0; }
+.article-rule { margin: 1.1rem 0 2.5rem !important; }
+.article-meta .article-time + .article-date { margin-left: -0.35rem; }
+/* pages without tags (e.g. /now) start the title where the tags would be */
+#container > div > h1.article-title:first-child { margin-top: 2.5rem !important; }
+.article-meta .article-time + .article-date { margin-left: -0.4rem; }
