@@ -6,30 +6,7 @@
 <section id=container>
 	<a class="dim-text big-text" style="color: var(--clr-fg);" href=../> <svg class="larrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 6 9 12 15 18"></polyline></svg> Back to Blog</a>
 	<div>
-                {{ with .Params.tags }}
-                <section class="tags article-tags">
-                  {{ range . }}<span class=tag>{{ . }}</span>{{ end }}
-                </section>
-                {{ end }}
-		<h1 class="article-title">{{ .Title }}</h1>
-      {{ with .Description }}
-      <p class="article-dek">{{ . }}</p>
-      {{ end }}
-    <span class="article-meta small-text">
-      <time class=article-date datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 02, 2006" }}</time>
-      {{ with .Params.time }}<span class="meta-dot" aria-hidden="true"></span><span class=article-time>{{ . }}</span>{{ end }}
-
-      <div class="copy-wrapper">
-        <span class="copy-feedback" aria-live="polite">Copied</span>
-        <button class="copy-btn" onclick="copyLink(this)" aria-label="Copy Link">
-          <!-- Link Icon -->
-          <svg class="icon-link" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--clr-gray)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
-          <!-- Check Icon (Hidden initially) -->
-          <svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-        </button>
-      </div>
-    </span>
-    <hr class="article-rule">
+                {{ partial "article-header.html" . }}
 	</div>
 	<div class="prose">{{ .Content }}</div>
 	<!--i>This page was last edited on {{ .Lastmod.Format "02 Jan 2006 at 03:04 pm" }}</i-->
@@ -38,33 +15,11 @@
     <span class=left><span class=heading-article>Thanks for reading!</span><span class=text>If you enjoyed this article, I have an RSS feed you might want to subscribe to.</span></span>
     <a href=/blog/index.xml class=button>Subscribe</a>
   </span>
-  <span class="small-caps-text read-next-label">Read Next</span>
-  <span class="read-next-articles">
-{{ $prev := .PrevInSection }}
-{{ $next := .NextInSection }}
-
-{{ if (not $next) }}
-  {{ with $prev }}
-    {{ $next = .PrevInSection }}
-  {{ end }}
-{{ end }}
-
-{{ if (not $prev) }}
-  {{ with $next }}
-    {{ $prev = .NextInSection }}
-  {{ end }}
-{{ end }}
-
-{{ with $prev }}
-<a href="{{ .RelPermalink }}" class="read-next-article"><span class="read-next-meta">{{ with .Params.tags }}{{ index . 0 }} · {{ end }}{{ .Date.Format "Jan 02, 2006" }}</span><span class=heading-article>{{ .Title}}</span><span class="small-text read-next-desc">{{ .Description }}</span></a>
-{{ end }}
-{{ with $next }}
-<a href="{{ .RelPermalink }}" class="read-next-article"><span class="read-next-meta">{{ with .Params.tags }}{{ index . 0 }} · {{ end }}{{ .Date.Format "Jan 02, 2006" }}</span><span class=heading-article>{{ .Title}}</span><span class="small-text read-next-desc">{{ .Description }}</span></a>
-{{ end }}
-  </span>
+  {{ partial "read-next.html" . }}
 </section>
 </main>
 	{{ partial "footer" . }}
 </body>
 <script src="/js/cpybtn.js?v={{ now.Unix }}"></script>
+<script src="/js/lightbox.js?v={{ now.Unix }}" defer></script>
 </html>

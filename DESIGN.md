@@ -16,8 +16,8 @@ generic: personal content (name, links, intro, photo) belongs in content files o
 3. **CSS only.** Interactions are plain CSS transitions. JavaScript only where CSS can't
    do the job (e.g. the scrolled-header class).
 4. **One accent, used deliberately.** Blue (`--clr-accent`) marks *where you are* (the nav
-   underline), *who I am* (my name) and *anchors each article* (its first tag, drop cap, link
-   underlines and the subscribe button), so a page is never washed out at rest. It is never a hover colour.
+   underline), *who I am* (my name) and *anchors each article* (its first tag, link underlines and
+   list bullets), so a page is never washed out at rest. It is never a hover colour.
    Yellow highlight is only for emphasis inside articles.
 5. **Neutral greys.** The background stays neutral black, not tinted.
 
@@ -55,9 +55,14 @@ generic: personal content (name, links, intro, photo) belongs in content files o
   subtitle in the body font (regular, light grey), then "date · read time" (date brighter,
   read time dimmer) with the copy-link button on the right.
 - Links in articles: white text with a thin blue underline; hover makes it solid.
+- Lists: blue bullets for the first level, grey for nested; numbered lists in grey.
+- Article images: full width, 8 px radius, hairline border, lazy-loaded. Clicking opens the
+  image whole on a dark backdrop (click or Esc to close). Captions sit under the image,
+  left-aligned, small grey.
+- Every article-like page (posts, guide sub-pages) uses the shared `article-header` and
+  `read-next` partials, so they always look the same.
 - Highlights are a soft yellow marker stroke on the lower half of the text, not a block.
-- Drop cap: Playfair, about three lines tall, in the accent blue.
-- Article ending: one divider, a quiet subscribe box (home-button shape, tinted blue),
+- Article ending: one divider, a quiet subscribe box (neutral, home-button shape),
   then Read next cards showing tag · date, title and description.
 
 ## Icons

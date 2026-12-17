@@ -1,0 +1,25 @@
+{{/* Shared "Read next": the neighbouring two pages in the same section. */}}
+<span class="small-caps-text read-next-label">Read Next</span>
+  <span class="read-next-articles">
+{{ $prev := .PrevInSection }}
+{{ $next := .NextInSection }}
+
+{{ if (not $next) }}
+  {{ with $prev }}
+    {{ $next = .PrevInSection }}
+  {{ end }}
+{{ end }}
+
+{{ if (not $prev) }}
+  {{ with $next }}
+    {{ $prev = .NextInSection }}
+  {{ end }}
+{{ end }}
+
+{{ with $prev }}
+<a href="{{ .RelPermalink }}" class="read-next-article"><span class="read-next-meta">{{ with .Params.tags }}{{ index . 0 }} · {{ end }}{{ .Date.Format "Jan 02, 2006" }}</span><span class=heading-article>{{ .Title}}</span><span class="small-text read-next-desc">{{ .Description }}</span></a>
+{{ end }}
+{{ with $next }}
+<a href="{{ .RelPermalink }}" class="read-next-article"><span class="read-next-meta">{{ with .Params.tags }}{{ index . 0 }} · {{ end }}{{ .Date.Format "Jan 02, 2006" }}</span><span class=heading-article>{{ .Title}}</span><span class="small-text read-next-desc">{{ .Description }}</span></a>
+{{ end }}
+  </span>

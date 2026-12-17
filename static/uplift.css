@@ -204,7 +204,7 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 /* ---------- 12. Read next ---------- */
 .read-next-articles { gap: 0.75rem; margin-top: 1rem; }
 .read-next-article {
-  padding: 1.6rem 1.75rem; border-radius: 8px;
+  padding: 2rem 2rem; border-radius: 8px;
   background: var(--clr-bg-alt2); border: 1px solid var(--clr-bg3);
   display: flex; flex-direction: column; gap: 0.4rem;
   transition: background-color 0.15s ease, border-color 0.15s ease;
@@ -249,12 +249,6 @@ h1.article-title { margin: 0.5rem 0 0.75rem; }
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
 }
 
-/* drop cap: Playfair, three lines tall, light */
-.prose > p:first-of-type::first-letter {
-  float: left; font-family: var(--font-family-heading); font-weight: 500;
-  font-size: 4.1em; line-height: 0.82; color: var(--clr-accent);
-  margin: 0.06em 0.12em 0 0; padding: 0;
-}
 
 /* ending: one divider, a quiet subscribe box, read next */
 .article-end-rule { margin: 3rem 0 2rem; }
@@ -312,12 +306,40 @@ h1.article-title { margin: 0.5rem 0 0.75rem; }
   transform: none !important; transition: opacity 0.15s ease !important;
 }
 
-/* subscribe: the home button shape, tinted with the accent so the ending has an anchor */
-.subscribe .button {
-  background: var(--clr-accent-bg2) !important; color: var(--clr-accent) !important;
-  border-color: var(--clr-accent-bg) !important;
+
+/* ---------- 16. Lists, images, tables in articles ---------- */
+.prose ul, .prose ol { padding-left: 1.4rem; margin: 0 0 1.4em; }
+.prose li { margin: 0.45em 0; padding-left: 0.2rem; }
+.prose li > ul, .prose li > ol { margin: 0.35em 0 0.5em; }
+.prose ul > li::marker { color: var(--clr-accent); font-weight: 400; font-size: 0.9em; }
+.prose ul ul > li::marker { color: var(--clr-gray); }
+.prose ol > li::marker {
+  color: var(--clr-gray); font-weight: 500; font-variant-numeric: tabular-nums;
 }
-.subscribe .button:hover {
-  background: var(--clr-accent-bg) !important; color: var(--clr-accent) !important;
-  border-color: color-mix(in srgb, var(--clr-accent) 40%, var(--clr-accent-bg)) !important;
+
+.prose figure { margin: 2.25rem 0; }
+.prose figure img, .prose p > img, .prose > img {
+  width: 100%; border-radius: 8px; border: 1px solid var(--clr-bg4);
+  cursor: zoom-in; transition: border-color 0.15s ease !important;
 }
+.prose figure img:hover, .prose p > img:hover, .prose > img:hover { border-color: var(--clr-bg5); }
+.prose figcaption {
+  font-style: normal; text-align: left; margin: 0.6rem 0 0;
+  font-size: 0.85rem; color: var(--clr-gray);
+}
+
+.prose table th { font-family: var(--font-family); }
+.prose table { border-radius: 8px; }
+
+/* image viewer: click an article image to see it whole; click or Esc to close */
+.lightbox {
+  border: 0; padding: 0; background: transparent; max-width: 94vw; max-height: 92vh;
+  outline: none;
+}
+.lightbox::backdrop { background: rgba(0, 0, 0, 0.88); }
+.lightbox img {
+  max-width: 94vw; max-height: 92vh; width: auto; height: auto;
+  object-fit: contain; border-radius: 6px; filter: none !important; cursor: zoom-out;
+}
+.lightbox[open], .lightbox[open]::backdrop { animation: lb-in 0.15s ease; }
+@keyframes lb-in { from { opacity: 0; } }
