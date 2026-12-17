@@ -56,14 +56,15 @@ to `--clr-fg2` on hover.
 - GitHub logo → opens a repository.
 - ↗ → opens something live elsewhere.
 - Scroll → opens a write-up on this site.
-- Chevrons (‹ ›) for "Back to …" and "All …" links. On hover the label brightens, a 1 px
-  hairline draws under it and the chevron steps 2 px. Back links hang their chevron in
+- Chevrons (‹ ›) for "Back to …" and "All …" links. On hover the label brightens and the
+  chevron steps 2 px (no underline). Back links hang their chevron in
   the left margin so the label lines up with the content edge.
 
 ## Layout
 - Content width 900 px with 4 vw side padding; header, footer and hairlines align to it.
 - Section spacing: `--section-gap` (3–4 rem).
-- Buttons: 16 × 28 px padding on desktop, 12 × 18 px on phones.
+- Buttons: 18 × 32 px padding on desktop, 15 × 24 px on phones.
+- Card insides: 2.25 × 2 rem on desktop, 1.75 × 1.5 rem on phones.
 
 ## Footer
 One line. Left: name, then copyright (dimmer). Right: links in one group. All dim; hover
