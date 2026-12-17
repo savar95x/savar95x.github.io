@@ -59,6 +59,11 @@ generic: personal content (name, links, intro, photo) belongs in content files o
 - Article images: full width, 8 px radius, hairline border, lazy-loaded. Clicking opens the
   image whole on a dark backdrop (click or Esc to close). Captions sit under the image,
   left-aligned, small grey.
+- Sharing: two quiet buttons by the date. Link button copies the link (on phones it opens
+  the system share sheet); the "T" button copies "Title — link". Only the used button
+  shows a check, with a small blue label for 1.8 s.
+- Section links: headings show a dim "#" on hover; clicking it copies a link to that
+  section and turns the # blue briefly.
 - Every article-like page (posts, guide sub-pages) uses the shared `article-header` and
   `read-next` partials, so they always look the same.
 - Highlights are a soft yellow marker stroke on the lower half of the text, not a block.

@@ -1,0 +1,13 @@
+{{/* Share buttons: on phones the link button opens the system share sheet; elsewhere it
+     copies the link. The second button copies "Title — link". */}}
+<div class="copy-wrapper" data-title="{{ .Title }}">
+  <span class="copy-feedback" aria-live="polite"></span>
+  <button class="copy-btn copy-title-btn" type="button" data-copy="title" aria-label="Copy title and link" title="Copy title and link">
+    <svg class="icon-link" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5h16v2"></path><path d="M9 19h6"></path><path d="M12 5v14"></path></svg>
+    <svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+  </button>
+  <button class="copy-btn" type="button" data-copy="link" aria-label="Copy link" title="Copy link">
+    <svg class="icon-link" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+    <svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+  </button>
+</div>

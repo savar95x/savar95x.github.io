@@ -343,3 +343,31 @@ h1.article-title { margin: 0.5rem 0 0.75rem; }
 }
 .lightbox[open], .lightbox[open]::backdrop { animation: lb-in 0.15s ease; }
 @keyframes lb-in { from { opacity: 0; } }
+
+/* ---------- 17. Share buttons and section links ---------- */
+.copy-wrapper { gap: 0.25rem; }
+.copy-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; }
+.copy-btn .icon-link { stroke: var(--clr-gray); }
+.copy-btn:hover .icon-link { stroke: var(--clr-fg); }
+/* only the button that was used shows its check mark */
+.copy-wrapper.active .copy-btn:not(.done) { background: transparent !important; border-color: transparent !important; }
+.copy-btn .icon-check { opacity: 0; }
+.copy-btn.done { background: var(--clr-accent-bg2) !important; border-color: var(--clr-accent-bg) !important; }
+.copy-btn.done .icon-link { opacity: 0; }
+.copy-btn.done .icon-check { opacity: 1; }
+.copy-wrapper .copy-feedback { position: static !important; margin-right: 0.4rem; white-space: nowrap; }
+/* phones: one button that opens the share sheet */
+@media (pointer: coarse) { .copy-title-btn { display: none; } }
+
+.prose .has-anchor { position: relative; scroll-margin-top: 90px; }
+.heading-anchor {
+  margin-left: 0.5rem; font-family: var(--font-family); font-weight: 400;
+  font-size: 0.8em; color: var(--clr-bg5) !important; text-decoration: none !important;
+  border: 0 !important; opacity: 0; transition: opacity 0.15s ease, color 0.15s ease !important;
+}
+.prose .has-anchor:hover .heading-anchor, .heading-anchor:focus-visible { opacity: 1; }
+.heading-anchor:hover { color: var(--clr-fg2) !important; }
+.heading-anchor.copied { color: var(--clr-accent) !important; opacity: 1; }
+@media (pointer: coarse) { .heading-anchor { opacity: 0.6; } }
+.copy-wrapper.active .copy-btn:not(.done) .icon-link { opacity: 1; transform: none; }
+.copy-wrapper.active .copy-btn:not(.done) .icon-check { opacity: 0; }

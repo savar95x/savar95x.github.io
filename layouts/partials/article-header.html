@@ -12,14 +12,6 @@
       <time class=article-date datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 02, 2006" }}</time>
       {{ with .Params.time }}<span class="meta-dot" aria-hidden="true"></span><span class=article-time>{{ . }}</span>{{ end }}
 
-      <div class="copy-wrapper">
-        <span class="copy-feedback" aria-live="polite">Copied</span>
-        <button class="copy-btn" onclick="copyLink(this)" aria-label="Copy Link">
-          <!-- Link Icon -->
-          <svg class="icon-link" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--clr-gray)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
-          <!-- Check Icon (Hidden initially) -->
-          <svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-        </button>
-      </div>
+      {{ partial "share.html" . }}
     </span>
     <hr class="article-rule">

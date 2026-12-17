@@ -1,0 +1,2 @@
+{{- /* Headings get an id and a "#" that copies a link to the section (see cpybtn.js). */ -}}
+<h{{ .Level }} id="{{ .Anchor | safeURL }}" class="has-anchor">{{ .Text | safeHTML }}{{ if ge .Level 2 }}<a class="heading-anchor" href="#{{ .Anchor | safeURL }}" aria-label="Copy link to this section">#</a>{{ end }}</h{{ .Level }}>
