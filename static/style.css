@@ -3,7 +3,7 @@
 /*@import url('https://fonts.googleapis.com/css2?family=Work+Sans:wght@400..700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&display=swap');*/
 /*removes the unattractive defaults*/
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 input{outline:none;border:none;} button{border:none;}
 li::marker {
   color: var(--clr-accent); /* Reddish color */
@@ -63,7 +63,7 @@ html.is-leaving .transition-fade {
 	--font-size-h4: clamp(1.125rem, 3vw, 1.25rem);
 
 	--font-family: "IBM Plex Sans", system-ui, sans-serif;
-	--font-family-heading: "Newsreader", Georgia, serif;
+	--font-family-heading: "Playfair Display", Georgia, serif;
 
 	--clr-fg-alt: var(--clr-fg2);
 	--clr-bg-alt: #0d0d0d;
