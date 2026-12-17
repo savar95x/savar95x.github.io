@@ -46,7 +46,7 @@ generic: personal content (name, links, intro, photo) belongs in content files o
   never change on hover. The profile photo is the one exception (grey → colour on hover).
 
 ## Type
-- Headings: Playfair Display. Body: Geist.
+- Headings: Playfair Display. Body: IBM Plex Sans.
 - Project names are lowercase (deliberate).
 - Articles use the full content width of the page (900 px container).
 
