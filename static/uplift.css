@@ -6,6 +6,18 @@
 
 /* ---------- 1. Colour ---------- */
 :root {
+  /* colorchange v1: lifted charcoal surfaces, calmer accent (revert this block to undo) */
+  --clr-bg:      hsl(0, 0%, 7%);    /* page */
+  --clr-bg-alt:  hsl(0, 0%, 8.5%);
+  --clr-bg-alt2: hsl(0, 0%, 10%);   /* card */
+  --clr-bg2:     hsl(0, 0%, 12%);   /* card hover */
+  --clr-bg3:     hsl(0, 0%, 14%);   /* hairlines */
+  --clr-bg4:     hsl(0, 0%, 18%);   /* borders */
+  --clr-bg5:     hsl(0, 0%, 22%);   /* strong borders */
+  --clr-trans:   rgba(18, 18, 18, 0.9);
+  --clr-accent:  hsl(213, 70%, 66%);
+  --card-shadow: 0 10px 28px -14px rgba(0, 0, 0, 0.75);
+
   /* neutral background kept from style.css; only grey text is brightened for contrast */
   --clr-gray:    hsl(0, 0%, 53%);
   --clr-fg-dark: hsl(0, 0%, 53%);
@@ -32,7 +44,7 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .nav-link-active::after, .nav-link-active:hover::after { width: 14px !important; }
 
 /* frosted header once scrolled */
-.scrolled { background: rgba(10, 10, 10, 0.72) !important; }
+.scrolled { background: rgba(18, 18, 18, 0.72) !important; }
 #header-wrapper {
   border-bottom: 1px solid transparent;
   transition: background-color 0.2s ease, border-color 0.2s ease !important;
@@ -59,7 +71,7 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 .card, .card-article, .note-card {
   background: var(--clr-bg-alt2);
   border: 1px solid var(--clr-bg3);
-  box-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+  box-shadow: var(--card-shadow);
   transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 /* keep text colour fixed: no blue flash when the cursor leaves */

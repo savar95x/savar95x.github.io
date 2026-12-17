@@ -20,15 +20,15 @@ generic: personal content (name, links, intro, photo) belongs in content files o
    Yellow highlight is only for emphasis inside articles.
 5. **Neutral greys.** The background stays neutral black, not tinted.
 
-## Tokens (all in `static/style.css` `:root`)
+## Tokens (`static/style.css` `:root`, overridden in `static/uplift.css` by colorchange v1)
 | Role | Token |
 |---|---|
-| Page | `--clr-bg` (4%) |
-| Card | `--clr-bg-alt2` (6%) |
-| Card hover / raised | `--clr-bg2` (7%) |
-| Hairlines | `--clr-bg3` (10%) |
-| Borders | `--clr-bg4` (14%) |
-| Strong borders | `--clr-bg5` (18%) |
+| Page | `--clr-bg` (7%) |
+| Card | `--clr-bg-alt2` (10%) |
+| Card hover / raised | `--clr-bg2` (12%) |
+| Hairlines | `--clr-bg3` (14%) |
+| Borders | `--clr-bg4` (18%) |
+| Strong borders | `--clr-bg5` (22%) |
 | Text | `--clr-fg` 90% · `--clr-fg1` 75% · `--clr-fg2` 65% · `--clr-fg3` 55% · `--clr-gray` 53% |
 
 ## Motion
