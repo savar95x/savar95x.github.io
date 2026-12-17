@@ -222,10 +222,6 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
 }
 
 /* ---------- 14. Article page ---------- */
-.article-kicker {
-  display: block; margin-top: 2rem; font-size: 0.85rem; font-weight: 500;
-  color: var(--clr-accent); letter-spacing: 0.02em;
-}
 h1.article-title { margin: 0.5rem 0 0.75rem; }
 .article-dek {
   font-family: var(--font-family); font-style: normal; font-weight: 400;
@@ -233,8 +229,12 @@ h1.article-title { margin: 0.5rem 0 0.75rem; }
   margin: 0 0 1.75rem; max-width: 40rem;
 }
 .article-meta {
-  display: flex; align-items: center; gap: 1.25rem; color: var(--clr-gray);
+  display: flex; align-items: center; gap: 0.75rem;
+  font-size: 0.875rem; font-variant-numeric: tabular-nums;
 }
+.article-meta .article-date { color: var(--clr-fg2); }
+.article-meta .article-time { color: var(--clr-gray); }
+.meta-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--clr-bg5); }
 .article-meta .copy-wrapper { margin-left: auto; }
 .article-rule { margin: 1rem 0 2.25rem; }
 
@@ -274,3 +274,50 @@ h1.article-title { margin: 0.5rem 0 0.75rem; }
 .read-next-meta { font-size: 0.8rem; color: var(--clr-gray); }
 .read-next-desc { color: var(--clr-gray); }
 .subscribe .button:hover { filter: none; }
+
+/* ---------- 15. Article tags, links, copy button, subscribe ---------- */
+/* tags: first one is the category (accent), the rest are quiet */
+.article-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 2rem 0 0; }
+.article-tags .tag {
+  font-size: 0.75rem; padding: 0.2rem 0.55rem; border-radius: 4px;
+  color: var(--clr-fg2); background: var(--clr-bg3); border: 1px solid var(--clr-bg4);
+}
+.article-tags .tag:first-child {
+  color: var(--clr-accent); background: var(--clr-accent-bg2); border-color: var(--clr-accent-bg);
+}
+
+/* links in text: white with a thin blue underline; hover makes the underline solid */
+.prose p a, .prose li a {
+  color: var(--clr-fg); font-weight: 500; border-bottom: 0 !important; padding: 0;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--clr-accent) 50%, transparent);
+  transition: text-decoration-color 0.15s ease, text-decoration-thickness 0.15s ease !important;
+}
+.prose p a:hover, .prose li a:hover {
+  color: var(--clr-fg); text-decoration-color: var(--clr-accent); text-decoration-thickness: 2px;
+}
+
+/* copy link: plain crossfade, small "Copied" label */
+.copy-btn {
+  width: 32px; height: 32px; margin: 0; border-radius: 6px; color: var(--clr-gray);
+  transition: background-color 0.15s ease, border-color 0.15s ease !important;
+}
+.copy-btn svg { transition: opacity 0.15s ease !important; transform: none !important; }
+.copy-btn .icon-link { stroke: var(--clr-gray); }
+.copy-btn:hover .icon-link { stroke: var(--clr-fg); }
+.copy-wrapper.active .copy-btn { background: var(--clr-accent-bg2); border-color: var(--clr-accent-bg); }
+.copy-feedback {
+  font-family: var(--font-family) !important; font-style: normal !important;
+  font-size: 0.8rem; color: var(--clr-accent); right: 42px; bottom: auto;
+  transform: none !important; transition: opacity 0.15s ease !important;
+}
+
+/* subscribe: the home button shape, tinted with the accent so the ending has an anchor */
+.subscribe .button {
+  background: var(--clr-accent-bg2) !important; color: var(--clr-accent) !important;
+  border-color: var(--clr-accent-bg) !important;
+}
+.subscribe .button:hover {
+  background: var(--clr-accent-bg) !important; color: var(--clr-accent) !important;
+  border-color: color-mix(in srgb, var(--clr-accent) 40%, var(--clr-accent-bg)) !important;
+}
