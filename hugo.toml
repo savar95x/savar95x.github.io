@@ -16,3 +16,8 @@ enableRobotsTXT = true
 [markup.tableOfContents]
   startLevel = 2
   endLevel = 3
+
+[params]
+  # Profile photo on the home page: a square head-and-shoulders shot works best.
+  avatar = "/imgs/me/avatar.jpg"
+  avatarAlt = "Savar"

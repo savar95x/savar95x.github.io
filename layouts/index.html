@@ -3,9 +3,9 @@
   {{ partial "header.html" . }}
   <main>
     <section id=container> 
-      <section class=div>
-        <img class=round-image src=/imgs/me/main.jpg alt="Savar, standing outdoors with his arms crossed" />
+      <section class="div hero">
         <section>
+          {{ with site.Params.avatar }}<img class="avatar" src="{{ . }}" alt="{{ site.Params.avatarAlt | default "Photo of me" }}" width="96" height="96" />{{ end }}
           <h1 class="hero-statement">
             <span class="hero-strong">Hello, I'm Savar.</span>
             <span class="hero-soft">A graduate of <span class="marker">IIT Madras</span>, in <span class="marker">Electrical Engineering</span>.</span>

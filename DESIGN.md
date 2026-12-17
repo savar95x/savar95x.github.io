@@ -115,7 +115,7 @@ One line, plain. Left: "© year Name" as text. Right: links in one group. All di
 brightens one step.
 
 ## Inspiration notes (branch `inspired`)
-- Hero: a short two-tone statement in regular weight (greeting bright, degree soft), as on
+- Hero: text-led. A small round portrait (96 px, set by `params.avatar`) above a short two-tone statement in regular weight (greeting bright, degree soft), as on
   andersnoren.se; key words carry the article marker; one smaller line below.
 - Meta text in IBM Plex Mono (dates, tags, labels, read time, footer, secondary links), after
   helenazhang.com.

@@ -577,3 +577,17 @@ h1, .div h1 { font-size: var(--fs-page-title); font-weight: 500; color: var(--tx
   #cards.card-pile > .card:nth-child(4) { transform: rotate(-0.7deg); }
   #cards.card-pile > .card:hover, #cards.card-pile > .card:focus-visible { transform: rotate(0deg); }
 }
+
+/* hero: text-led, with a small round portrait above the greeting */
+.div.hero { display: block !important; padding: 4.5rem 0 1rem !important; }
+.avatar {
+  display: block; width: 96px; height: 96px; border-radius: 50%; object-fit: cover;
+  border: 1px solid var(--clr-bg4); margin: 0 0 1.75rem;
+  filter: grayscale(75%); transition: filter 0.3s ease;
+}
+.avatar:hover { filter: grayscale(0%); }
+.hero .hero-statement { max-width: 36rem; }
+@media screen and (max-width: 600px) {
+  .div.hero { padding: 2.5rem 0 0.5rem !important; }
+  .avatar { width: 80px; height: 80px; margin-bottom: 1.25rem; }
+}
