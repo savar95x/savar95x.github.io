@@ -134,7 +134,7 @@
   position: absolute;
   bottom: 1px;
   right: 40px;
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-family-heading);
   font-style: italic;
   color: var(--clr-accent);
   font-size: 0.8rem;

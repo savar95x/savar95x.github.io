@@ -46,7 +46,7 @@ generic: personal content (name, links, intro, photo) belongs in content files o
   never change on hover. The profile photo is the one exception (grey → colour on hover).
 
 ## Type
-- Headings: Playfair Display. Body: IBM Plex Sans.
+- Headings: Newsreader (serif). Body: IBM Plex Sans.
 - Project names are lowercase (deliberate).
 - Articles use the full content width of the page (900 px container).
 
@@ -67,5 +67,5 @@ to `--clr-fg2` on hover.
 - Card insides: 2.25 × 2 rem on desktop, 1.75 × 1.5 rem on phones.
 
 ## Footer
-One line. Left: name, then copyright (dimmer). Right: links in one group. All dim; hover
+One line, plain. Left: "© year Name" as text. Right: links in one group. All dim; hover
 brightens one step.
