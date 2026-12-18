@@ -133,3 +133,7 @@ goes to Google Fonts or unpkg.
 A bordered, rounded list (like tables): each row is one link with an icon, a mono uppercase
 label, the value in white, and a ↗ on the right. Hovering brightens the row, the icon and
 the ↗. On phones the label hides and the value takes its place.
+
+## Socials
+- Home: quiet labelled chips under the hero buttons (GitHub, LinkedIn, Reddit, Mail). Pill border, muted text, hover brightens only.
+- About: the full Contact Me list (Mail, GitHub, LinkedIn, Reddit, Instagram, Resume).
