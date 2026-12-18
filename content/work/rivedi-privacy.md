@@ -4,7 +4,7 @@ description: "What Rivedi does with your data."
 url: "/work/rivedi/privacy/"
 layout: article
 date: 2026-12-16T20:00:00+05:30
-time: "3 min read"
+time: "4 min read"
 build:
   list: never
 ---

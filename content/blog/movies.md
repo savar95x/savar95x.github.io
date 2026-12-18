@@ -5,7 +5,7 @@ date: 2024-01-08T02:38:28+05:30
 lastmod: 2025-02-07T17:21:28+05:30
 image: "/imgs/cinema.webp"
 image2: "/imgs/movies.webp"
-time: "2 min read"
+time: "4 min read"
 tags: [Cinema, Favourites]
 ---
 I'd recommend everyone to watch these at least once in their lifetimes.

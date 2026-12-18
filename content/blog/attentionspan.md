@@ -5,7 +5,7 @@ date: 2025-01-06T01:26:28+05:30
 lastmod: 2025-09-29T03:58:28+05:30
 image: "/imgs/attentionspan.webp"
 tags: [Productivity, Summary]
-time: "3 min read"
+time: "5 min read"
 ---
 A summary to [this video](https://www.youtube.com/watch?v=H86iO0mtsDI&pp=ygUNYnJhaW5yb3QgYWV2eQ%3D%3D) by @[aevytv](https://www.youtube.com/@aevytv/videos).  
 

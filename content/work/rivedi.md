@@ -3,7 +3,7 @@ title: "Rivedi"
 description: "A private journal for films and shows"
 date: 2026-12-16T20:00:00+05:30
 layout: article
-time: "5 min read"
+time: "8 min read"
 image: "/imgs/rivedi/banner-og.webp"
 tags: ["Android", "Kotlin"]
 ---
