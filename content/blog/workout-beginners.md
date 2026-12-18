@@ -20,7 +20,7 @@ The goal of this article is to impart basic knowledge and a roadmap for beginner
 There are three pillars to your progression in the gym;  
 <span class="highlight">Nutrition</span>, <span class="highlight">Recovery</span>, and <span class="highlight">Training</span>.  
 
-Note that I put training on last, since it easily by far the most insignificant out of the three.  
+Note that I put training last on purpose. It matters, but it's the easy part to get right, and it won't grow you on its own if the other two are missing.  
 It is actually the fun part, what's hard to follow is a good and healthy diet, and going to bed at 9pm everyday.  
 That said, it is still important to understand basic muscle science.  
 
@@ -45,7 +45,6 @@ That said, it is still important to understand basic muscle science.
 <span style="color: var(--clr-fg-dark);" class="ph ph-file-text"></span> **4.1** [Sleep](/blog/workout-sections/4/1/)  
 <span style="color: var(--clr-fg-dark);" class="ph ph-file-text"></span> **4.2** [Stress Management](/blog/workout-sections/4/2/)  
 
-Sleep, flexing and stretching, meditation, stress management
 
 ## Long term progression
 
