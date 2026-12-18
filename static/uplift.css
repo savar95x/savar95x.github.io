@@ -590,3 +590,36 @@ main p a:not(.button):not(.big-text):hover, main li a:not(.button):hover, .descr
 .card .description {
   display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
+
+/* ---------- 26. About: contact list ----------
+   A bordered list of rows (like the tables): icon, mono label, value, and a ↗ that
+   brightens with the row on hover. The whole row is the link. */
+#contact-me { display: block; margin: 0 0 1rem; }
+.contact-list {
+  display: flex; flex-direction: column; max-width: 34rem;
+  border: 1px solid var(--clr-bg4); border-radius: 10px; overflow: hidden;
+  background: var(--clr-bg-alt2);
+}
+.contact-row {
+  display: grid; grid-template-columns: 18px 5.5rem minmax(0, 1fr) 16px; align-items: center;
+  gap: 0 1rem; padding: 0.8rem 1.25rem !important; line-height: 1.4; margin: 0 !important; text-decoration: none !important; border: 0 !important;
+  transition: background-color 0.15s ease;
+}
+.contact-row + .contact-row { border-top: 1px solid var(--clr-bg3) !important; }
+.contact-row:hover { background: var(--clr-bg2); }
+.contact-row .ph { position: static; top: auto; display: block; line-height: 1; }
+.contact-icon { font-size: 18px; color: var(--tx-quiet); transition: color 0.15s ease; }
+.contact-label {
+  font-family: var(--font-mono); font-size: var(--fs-micro); color: var(--tx-quiet);
+  text-transform: uppercase; letter-spacing: 0.06em;
+}
+.contact-value {
+  font-size: 1rem; color: var(--tx-strong); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.contact-go { font-size: 15px; color: var(--clr-bg5); justify-self: end; transition: color 0.15s ease, transform 0.15s ease; }
+.contact-row:hover .contact-icon { color: var(--tx-strong); }
+.contact-row:hover .contact-go { color: var(--tx-strong); transform: translate(1px, -1px); }
+@media screen and (max-width: 520px) {
+  .contact-row { grid-template-columns: 18px minmax(0, 1fr) 16px; padding: 0.9rem 1rem !important; }
+  .contact-label { display: none; }
+}

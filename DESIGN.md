@@ -128,3 +128,8 @@ Sans, IBM Plex Mono), declared in `static/fonts/fonts.css`; the two main ones ar
 Phosphor icons (regular, bold, fill) live in `static/fonts/phosphor/` and load without
 blocking the page; a weight's font file only downloads on pages that use it. No request
 goes to Google Fonts or unpkg.
+
+## About: contact list
+A bordered, rounded list (like tables): each row is one link with an icon, a mono uppercase
+label, the value in white, and a ↗ on the right. Hovering brightens the row, the icon and
+the ↗. On phones the label hides and the value takes its place.

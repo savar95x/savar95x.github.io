@@ -29,20 +29,25 @@ I started this blog as a platform to express my thoughts, articulate my ideas, a
 <br>
 <br>
 <div class="contact-section">
-<span id=contact-me  class="small-caps-text">Contact Me</span>  
-<hr>
-<div class="tech-list">
-<a href="/savar_resume.pdf" target=_blank class="tech-link">
-<span class="tech-label">Resume</span>
-<span class="tech-value">savar_resume.pdf</span>
+<span id=contact-me class="small-caps-text">Contact Me</span>
+<div class="contact-list">
+<a href="mailto:savar95x@gmail.com" class="contact-row">
+<span class="ph ph-envelope-simple contact-icon" aria-hidden="true"></span>
+<span class="contact-label">Mail</span>
+<span class="contact-value">savar95x@gmail.com</span>
+<span class="ph ph-arrow-up-right contact-go" aria-hidden="true"></span>
 </a>
-<a href="mailto:savar95x@gmail.com" class="tech-link">
-<span class="tech-label">Mail</span>
-<span class="tech-value">savar95x@gmail.com</span>
+<a href="https://github.com/savar95x" class="contact-row">
+<span class="ph ph-github-logo contact-icon" aria-hidden="true"></span>
+<span class="contact-label">GitHub</span>
+<span class="contact-value">github.com/savar95x</span>
+<span class="ph ph-arrow-up-right contact-go" aria-hidden="true"></span>
 </a>
-<a href="https://github.com/savar95x" class="tech-link">
-<span class="tech-label">Github</span>
-<span class="tech-value">github.com/savar95x</span>
+<a href="/savar_resume.pdf" target=_blank class="contact-row">
+<span class="ph ph-file-text contact-icon" aria-hidden="true"></span>
+<span class="contact-label">Resume</span>
+<span class="contact-value">savar_resume.pdf</span>
+<span class="ph ph-arrow-up-right contact-go" aria-hidden="true"></span>
 </a>
 </div>
 </div>
@@ -59,55 +64,6 @@ color: var(--clr-gray);
 color: var(--clr-accent);
 }
 
-#contact-me {
-    margin-bottom: 0.75rem;
-display: block;
-}
-
-.tech-list {
-display: flex;
-         flex-direction: column;
-gap: 8px;
-     padding-top: 20px;
-}
-
-.tech-link {
-display: flex;
-width: 300px;
-gap: 20px;
-padding: 2px 0;
-transition: opacity 0.2s;
-}
-
-.tech-label {
-width: 70px;
-       text-transform: uppercase;
-       position: relative;
-       top: 0.3rem;
-       font-size: 0.7rem;
-       letter-spacing: 1px;
-color: var(--clr-gray);
-opacity: 0.6;
-         font-weight: 500;
-}
-
-.tech-value {
-    font-size: 1rem;
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-decoration-color: var(--clr-bg); 
-    text-underline-offset: 6px;
-    transition: all 0.2s ease;
-}
-
-.tech-link:hover .tech-value {
-color: var(--clr-accent);
-       text-decoration-color: var(--clr-accent); 
-}
-
-.tech-link:hover .tech-label {
-opacity: 1;
-}
 
 
 </style>
