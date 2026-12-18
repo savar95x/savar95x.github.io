@@ -60,6 +60,10 @@ where everything is regular weight). One scale on every page (tokens in `uplift.
 | `--fs-small` | 0.875rem | nav, buttons, secondary links ("All posts", "Back to"), article meta |
 | `--fs-micro` | 0.8125rem | tags, card dates, footer; uppercase labels at 0.75rem |
 
+On phones (600px and below) the bigger tokens step down a notch: page title 1.75rem,
+section 1.375rem, card title 1.125rem (project names 1rem), body 1rem, descriptions
+0.875rem. Small and micro stay the same (`uplift.css` section 28).
+
 Four tones: **strong** (headings, titles, active nav) > **body** (running text) >
 **muted** (descriptions, subtitles) > **quiet** (meta, labels, secondary links).
 A secondary link must never be louder than the description above it.
