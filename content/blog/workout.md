@@ -2,6 +2,7 @@
 title: "My Current Workout Split"
 description: How I structure my week for consistent gains
 date: 2025-01-18T16:35:28+05:30
+lastmod: 2026-12-18T18:42:00+05:30
 image: "/imgs/workout.webp"
 tags: [Lifting, Personal]
 time: "1 min read"
