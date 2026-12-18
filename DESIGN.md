@@ -87,8 +87,9 @@ Playfair 500; my name Playfair 600 italic.
   section and turns the # blue briefly.
 - Tables: in a rounded bordered box that scrolls sideways on phones; small uppercase grey
   header row; hairline row and column lines; no icons in cells.
-- Videos: cards with a 16:9 thumbnail, a small dark round play button, then tag, title and
-  description. 3 per row, 2 on tablets, 1 on phones. Thumbnails never open the image viewer.
+- Videos: a bordered list of rows (thumbnail, title, tag, one-line description). Clicking a
+  row opens a focused player (16:9, dark backdrop, title bar with close). Esc, the close
+  button or a click outside closes it and stops the video.
 - Every article-like page (posts, guide sub-pages, project write-ups) uses the shared `article-header` and
   `read-next` partials, so they always look the same.
 - Highlights are a soft yellow marker stroke on the lower half of the text, not a block.
@@ -118,7 +119,7 @@ brightens one step.
 
 ## Borrowed from helenazhang.com and tobiasfried.com
 - Meta text (dates, tags, labels, read time, footer, secondary links) in IBM Plex Mono.
-- A row of small Phosphor icon links (GitHub, Mail, Reddit, RSS) under the home buttons.
+- Socials on the home page live as plain text links in the intro ("You can find me on GitHub and Reddit, or just drop me a mail.").
 - Section headings carry a small Phosphor icon.
 - Intro highlights use the same yellow marker as articles.
 
