@@ -119,7 +119,6 @@ brightens one step.
 
 ## Borrowed from helenazhang.com and tobiasfried.com
 - Meta text (dates, tags, labels, read time, footer, secondary links) in IBM Plex Mono.
-- Socials on the home page live as plain text links in the intro ("You can find me on GitHub and Reddit, or just drop me a mail.").
 - Section headings carry a small Phosphor icon.
 - Intro highlights use the same yellow marker as articles.
 
