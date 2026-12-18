@@ -49,18 +49,6 @@ I started this blog as a platform to express my thoughts, articulate my ideas, a
 <span class="contact-value">linkedin.com/in/savar95x</span>
 <span class="ph ph-arrow-up-right contact-go" aria-hidden="true"></span>
 </a>
-<a href="https://reddit.com/user/SkAAR513" target=_blank rel=noopener class="contact-row">
-<span class="ph ph-reddit-logo contact-icon" aria-hidden="true"></span>
-<span class="contact-label">Reddit</span>
-<span class="contact-value">u/SkAAR513</span>
-<span class="ph ph-arrow-up-right contact-go" aria-hidden="true"></span>
-</a>
-<a href="https://instagram.com/savar95x" target=_blank rel=noopener class="contact-row">
-<span class="ph ph-instagram-logo contact-icon" aria-hidden="true"></span>
-<span class="contact-label">Instagram</span>
-<span class="contact-value">@savar95x</span>
-<span class="ph ph-arrow-up-right contact-go" aria-hidden="true"></span>
-</a>
 <a href="/savar_resume.pdf" target=_blank rel=noopener class="contact-row">
 <span class="ph ph-file-text contact-icon" aria-hidden="true"></span>
 <span class="contact-label">Resume</span>

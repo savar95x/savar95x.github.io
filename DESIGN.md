@@ -135,5 +135,5 @@ label, the value in white, and a ↗ on the right. Hovering brightens the row, t
 the ↗. On phones the label hides and the value takes its place.
 
 ## Socials
-- Home: quiet labelled chips under the hero buttons (GitHub, LinkedIn, Reddit, Mail). Pill border, muted text, hover brightens only.
-- About: the full Contact Me list (Mail, GitHub, LinkedIn, Reddit, Instagram, Resume).
+- Home: quiet labelled chips under the hero buttons (GitHub, LinkedIn, Mail). Pill border, muted text, hover brightens only.
+- About: the full Contact Me list (Mail, GitHub, LinkedIn, Resume).
