@@ -109,7 +109,7 @@ to `--clr-fg2` on hover.
 ## Layout
 - Content width 900 px with 4 vw side padding; header, footer and hairlines align to it.
 - Section spacing: `--section-gap` (3–4 rem).
-- Buttons: 18 × 32 px padding on desktop, 12 × 22 px on phones.
+- Hero buttons: 18 × 32 px padding on desktop, 15 × 26 px on phones (styles in `layouts/index.html`).
 - Project descriptions are one line (about 40 characters); longer text is cut with "…".
 - Card insides: 2.25 × 2 rem on desktop, 1.75 × 1.5 rem on phones.
 
@@ -137,3 +137,30 @@ the ↗. On phones the label hides and the value takes its place.
 ## Socials
 - Home: quiet mono links under the hero buttons (GitHub ↗ LinkedIn ↗ Mail ↗), same voice as "All posts ›" and the footer. No pills: the site has no rounded-pill shapes.
 - About: the full Contact Me list (Mail, GitHub, LinkedIn, Resume).
+
+## Writing on the site
+Text in Savar's own voice (/now, notes, About, intros) is plain and short, the way he'd
+write it. Use his words with the grammar fixed. No explaining, no "the unexpected part:",
+no bolded sentences. On /now, each item is a name plus at most one short line, linking
+to a page instead of describing.
+
+## Tried and rejected: don't bring these back
+Each of these was built, shown and turned down. Ask before reviving any of them.
+- A full redesign of the site (the overhaul must stay close to the original look).
+- Scroll reveals, page transitions, a reading progress bar, parallax.
+- Image zoom on hover, grayscale-to-colour on hover (except the profile photo), cards that lift.
+- Blue as a hover colour (e.g. "All posts" turning blue), a blue tint in the background.
+- A "currently building …" status in the header, a "latest note" block on the home page,
+  five links in the header (it has three: Writing, Work, About).
+- Tabs or filters on list pages, a table of contents in articles.
+- In articles: a drop cap, a bigger lede paragraph, an end-mark dot, a "copy title" T
+  button, an italic serif subtitle, a coloured subscribe box.
+- Fonts: Geist ("too common"), Newsreader. The serif stays Playfair Display.
+- Social links as an icon row under the hero buttons, as a sentence in the intro
+  ("You can find me on …"), or as rounded pills.
+- Reddit and Instagram links anywhere on the site.
+- Square icon buttons attached to or beside the hero buttons (four versions were mocked:
+  resume + download joined or apart, mail + copy, both). Savar has a different
+  "one button and one box" idea in mind. Ask him for a sketch before trying again.
+- The `inspired` branch: a bigger restyle inspired by helenazhang.com and tobiasfried.com.
+  Only the parts listed under "Borrowed from" above were kept.
