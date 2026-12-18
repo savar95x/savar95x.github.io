@@ -1,6 +1,6 @@
 ---
 title: "dwm"
-description: Custom dynamic window manager built in C. Optimized for keyboard-driven workflows
+description: "A keyboard-driven window manager in C"
 date: 2025-09-21T16:43:28+05:30
 image: "/imgs/dwm.webp"
 redirect: "https://github.com/savar95x/dwm"

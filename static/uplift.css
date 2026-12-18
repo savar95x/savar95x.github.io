@@ -181,8 +181,10 @@ body { opacity: 1; visibility: visible; }   /* no more hiding the page until fon
   transition: color 0.15s ease, transform 0.2s ease !important;
 }
 .big-text:hover .larrow, .big-text:hover .rarrow { color: var(--clr-fg); }
-.big-text:hover .larrow { transform: translateX(-2px); }
-.big-text:hover .rarrow { transform: translateX(2px); }
+/* chevrons sit 1px low so they line up with the lowercase letters, not the line box */
+.big-text .larrow, .big-text .rarrow { transform: translateY(1px); }
+.big-text:hover .larrow { transform: translate(-2px, 1px); }
+.big-text:hover .rarrow { transform: translate(2px, 1px); }
 
 /* back links: label lines up with the content edge, caret hangs in the margin */
 @media screen and (min-width: 720px) {
@@ -561,3 +563,30 @@ h1.article-title { margin: 0 0 0.6rem !important; }
 /* pages without tags (e.g. /now) start the title where the tags would be */
 #container > div > h1.article-title:first-child { margin-top: 2.5rem !important; }
 .article-meta .article-time + .article-date { margin-left: -0.4rem; }
+
+/* ---------- 25. One link style everywhere ----------
+   Every link inside running text (articles, About, page intros, notes, /now) is white
+   with a thin blue underline; hover makes the underline solid. */
+main p a:not(.button):not(.big-text), main li a:not(.button), .description a, .note-body a {
+  color: var(--tx-strong) !important; font-weight: 500; border-bottom: 0 !important; padding: 0;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--clr-accent) 50%, transparent);
+  transition: text-decoration-color 0.15s ease, text-decoration-thickness 0.15s ease !important;
+}
+main p a:not(.button):not(.big-text):hover, main li a:not(.button):hover, .description a:hover, .note-body a:hover {
+  color: var(--tx-strong) !important; text-decoration-color: var(--clr-accent); text-decoration-thickness: 2px;
+}
+/* About: the contact list follows the same rule */
+.tech-value {
+  color: var(--tx-strong); text-decoration: underline !important; text-decoration-thickness: 1px !important;
+  text-underline-offset: 4px !important;
+  text-decoration-color: color-mix(in srgb, var(--clr-accent) 50%, transparent) !important;
+  transition: text-decoration-color 0.15s ease, text-decoration-thickness 0.15s ease !important;
+}
+.tech-link:hover .tech-value { color: var(--tx-strong) !important; text-decoration-color: var(--clr-accent) !important; text-decoration-thickness: 2px !important; }
+.tech-label { font-family: var(--font-mono); opacity: 1 !important; color: var(--tx-quiet) !important; letter-spacing: 0.06em !important; }
+
+/* project descriptions: always one line */
+.card .description {
+  display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}

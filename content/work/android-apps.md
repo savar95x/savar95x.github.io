@@ -1,6 +1,6 @@
 ---
 title: "Android Apps"
-description: "Aria, Minutia and Hiatus: small native Android apps I use every day"
+description: "Small native apps I use every day"
 date: 2026-11-15T18:00:00+05:30
 layout: article
 time: "1 min read"

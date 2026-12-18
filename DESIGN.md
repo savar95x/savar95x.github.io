@@ -75,7 +75,8 @@ Playfair 500; my name Playfair 600 italic.
 - Article header: tags as small boxes (first one blue = category, the rest grey), title,
   subtitle as a small tracked uppercase line (13 px, muted), then "date · read time" (date brighter,
   read time dimmer) with the copy-link button on the right.
-- Links in articles: white text with a thin blue underline; hover makes it solid.
+- Links in any running text (articles, About, page intros, notes, /now): white text with a
+  thin blue underline; hover makes it solid. The About contact list follows the same rule.
 - Lists: blue bullets for the first level, grey for nested; numbered lists in grey.
 - Article images: full width, 8 px radius, hairline border, lazy-loaded. Clicking opens the
   image whole on a dark backdrop (click or Esc to close). Captions sit under the image,
@@ -108,6 +109,7 @@ to `--clr-fg2` on hover.
 - Content width 900 px with 4 vw side padding; header, footer and hairlines align to it.
 - Section spacing: `--section-gap` (3–4 rem).
 - Buttons: 18 × 32 px padding on desktop, 12 × 22 px on phones.
+- Project descriptions are one line (about 40 characters); longer text is cut with "…".
 - Card insides: 2.25 × 2 rem on desktop, 1.75 × 1.5 rem on phones.
 
 ## Footer

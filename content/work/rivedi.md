@@ -1,6 +1,6 @@
 ---
 title: "Rivedi"
-description: "A private journal for the films and shows you watch, with spoken reviews and a watchlist"
+description: "A private journal for films and shows"
 date: 2026-12-16T20:00:00+05:30
 layout: article
 time: "5 min read"
