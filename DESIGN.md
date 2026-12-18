@@ -96,6 +96,11 @@ Playfair 500; my name Playfair 600 italic.
 - Article ending: one divider, a quiet subscribe box (neutral, home-button shape),
   then Read next cards showing tag · date, title and description.
 
+## Favicon
+A hand-drawn cursive s in `--clr-fg` (#e6e6e6) ending in a blue dot (#61b5fa, the accent), in
+`static/favicon.svg` with a 64 px `favicon.png` fallback. The old Phosphor loop icon is kept as
+`static/favicon-old.svg`.
+
 ## Icons
 Thin line icons (Phosphor style, ~1.75 px stroke), 16–18 px, in `--clr-gray`, brightening
 to `--clr-fg2` on hover.
