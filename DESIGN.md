@@ -45,6 +45,8 @@ generic: personal content (name, links, intro, photo) belongs in content files o
 - Images: in cards, edge to edge under the card's top corners. In articles, 8 px radius
   and a 1 px `--clr-bg4` border. Images show in natural colour at 85% saturation and
   never change on hover. The profile photo is the one exception (grey → colour on hover).
+  Mockups with a transparent background go in `<figure class="bare">`: no border or radius,
+  so they sit straight on the page (e.g. the Rivedi banner).
 
 ## Type
 Hierarchy comes from **size and colour first, weight last** (inspired by andersnoren.se,

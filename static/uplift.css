@@ -682,3 +682,10 @@ main p a:not(.button):not(.big-text):hover, main li a:not(.button):hover, .descr
   .prose h3 { font-size: 1.125rem; }
   .card .heading { font-size: 1rem !important; }
 }
+
+/* ---------- 29. Bare figures ----------
+   For images with a transparent background (e.g. phone mockups): no box, border or radius,
+   so they sit straight on the page. Use <figure class="bare">. */
+.prose figure.bare img, .prose figure.bare img:hover {
+  border: 0 !important; border-radius: 0 !important; background: none !important;
+}

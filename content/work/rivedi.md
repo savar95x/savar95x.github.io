@@ -4,14 +4,14 @@ description: "A private journal for films and shows"
 date: 2026-12-16T20:00:00+05:30
 layout: article
 time: "5 min read"
-image: "/imgs/rivedi/banner.webp"
+image: "/imgs/rivedi/banner-og.webp"
 tags: ["Android", "Kotlin"]
 ---
 
 Rivedi (Italian for *see again*) is a private journal for what you watch, on Android. You log a film or a show, give
 it a score, and talk about it. That's it. Nobody else reads it.
 
-<figure>
+<figure class="bare">
 
 ![Rivedi: the Diary in the middle, with the Watchlist, Rewind and the long-press menus](/imgs/rivedi/banner.webp)
 </figure>
