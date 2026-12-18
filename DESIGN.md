@@ -47,6 +47,8 @@ generic: personal content (name, links, intro, photo) belongs in content files o
   never change on hover. The profile photo is the one exception (grey → colour on hover).
   Mockups with a transparent background go in `<figure class="bare">`: no border or radius,
   so they sit straight on the page (e.g. the Rivedi banner).
+- Last updated: an article whose front matter has a `lastmod` later than its `date` shows
+  "Updated <date>" after the read time. On phones the read time hides to keep one line.
 
 ## Type
 Hierarchy comes from **size and colour first, weight last** (inspired by andersnoren.se,

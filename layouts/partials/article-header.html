@@ -13,7 +13,8 @@
       <span class=article-time>Updated</span><time class=article-date datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "Jan 02, 2006" }}</time>
       {{ else }}
       <time class=article-date datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 02, 2006" }}</time>
-      {{ with .Params.time }}<span class="meta-dot" aria-hidden="true"></span><span class=article-time>{{ . }}</span>{{ end }}
+      {{ with .Params.time }}<span class="meta-dot meta-read" aria-hidden="true"></span><span class="article-time meta-read">{{ . }}</span>{{ end }}
+      {{ with .Params.lastmod }}{{ $u := time . }}{{ if gt $u.Unix $.Date.Unix }}<span class="meta-dot meta-updated" aria-hidden="true"></span><span class="article-time meta-updated">Updated <time datetime="{{ $u.Format "2006-01-02" }}">{{ $u.Format "Jan 02, 2006" }}</time></span>{{ end }}{{ end }}
       {{ end }}
 
       {{ partial "share.html" . }}
