@@ -657,15 +657,11 @@ main p a:not(.button):not(.big-text):hover, main li a:not(.button):hover, .descr
   .contact-label { display: none; }
 }
 
-/* ---------- 27. Home socials: quiet labelled chips under the hero buttons ---------- */
-.socials { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
-.socials a {
-  display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.4rem 0.8rem 0.4rem 0.7rem;
-  border: 1px solid var(--clr-bg4); border-radius: 999px; background: transparent;
-  font-size: var(--fs-small); line-height: 1.2; color: var(--tx-muted) !important;
-  text-decoration: none !important; background-image: none !important;
-  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+/* ---------- 27. Home socials: quiet mono links under the hero buttons ---------- */
+.elsewhere { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: -0.25rem; font-family: var(--font-mono); font-size: var(--fs-small); }
+.elsewhere a {
+  display: inline-flex; align-items: center; gap: 0.3rem; color: var(--tx-quiet) !important;
+  text-decoration: none !important; background-image: none !important; transition: color 0.15s ease;
 }
-.socials a:hover, .socials a:focus-visible { color: var(--tx-strong) !important; border-color: var(--clr-bg5, var(--clr-bg4)); background: var(--clr-bg-alt2); }
-.socials .ph { position: static; top: auto; display: block; line-height: 1; font-size: 15px; }
-@media screen and (max-width: 560px) { .socials { gap: 0.375rem; } .socials a { padding: 0.35rem 0.6rem 0.35rem 0.5rem; gap: 0.35rem; font-size: var(--fs-micro); } }
+.elsewhere a:hover, .elsewhere a:focus-visible { color: var(--tx-strong) !important; }
+.elsewhere .ph { position: static; top: auto; display: block; font-size: 12px; line-height: 1; }

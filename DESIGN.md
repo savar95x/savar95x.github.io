@@ -135,5 +135,5 @@ label, the value in white, and a ↗ on the right. Hovering brightens the row, t
 the ↗. On phones the label hides and the value takes its place.
 
 ## Socials
-- Home: quiet labelled chips under the hero buttons (GitHub, LinkedIn, Mail). Pill border, muted text, hover brightens only.
+- Home: quiet mono links under the hero buttons (GitHub ↗ LinkedIn ↗ Mail ↗), same voice as "All posts ›" and the footer. No pills: the site has no rounded-pill shapes.
 - About: the full Contact Me list (Mail, GitHub, LinkedIn, Resume).
