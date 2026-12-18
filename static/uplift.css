@@ -572,7 +572,7 @@ h1, .div h1 { font-size: var(--fs-page-title); font-weight: 500; color: var(--tx
 
 /* small icon before section headings */
 .line-heading { display: flex; align-items: center; gap: 0.6rem; }
-.section-icon { font-size: 0.8em; color: var(--tx-quiet); }
+.section-icon { font-size: 0.8em; color: var(--tx-quiet); transform: translateY(0.1em); } /* centre on the capitals, not the line box */
 
 /* monospace for meta: dates, tags, labels, read time, footer, secondary links */
 .date, .tag, .tag-article, .article-meta, .small-caps-text, .read-next-label, .read-next-meta,
@@ -656,15 +656,6 @@ main p a:not(.button):not(.big-text):hover, main li a:not(.button):hover, .descr
   .contact-row { grid-template-columns: 18px minmax(0, 1fr) 16px; padding: 0.9rem 1rem !important; }
   .contact-label { display: none; }
 }
-
-/* ---------- 27. Home socials: quiet mono links under the hero buttons ---------- */
-.elsewhere { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: -0.25rem; font-family: var(--font-mono); font-size: var(--fs-small); }
-.elsewhere a {
-  display: inline-flex; align-items: center; gap: 0.3rem; color: var(--tx-quiet) !important;
-  text-decoration: none !important; background-image: none !important; transition: color 0.15s ease;
-}
-.elsewhere a:hover, .elsewhere a:focus-visible { color: var(--tx-strong) !important; }
-.elsewhere .ph { position: static; top: auto; display: block; font-size: 12px; line-height: 1; }
 
 /* ---------- 28. Phone type scale ----------
    The desktop scale reads too big on phones. Below 600px every token steps down a notch;

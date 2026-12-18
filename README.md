@@ -93,7 +93,7 @@ In December 2026 the UI got a round of improvements, kept close to the original 
 - Section links on headings, tables that scroll sideways on phones, click-to-load videos and exercise video rows with a focused player.
 - Project write-ups use the same article layout. Projects have one-line descriptions and lowercase titles.
 - New Notes and /now pages.
-- A redesigned Contact Me list on About and plain mono social links under the home buttons.
+- A redesigned Contact Me list on About.
 - A new favicon: a cursive s with a blue dot.
 
 ## Preview

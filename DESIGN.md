@@ -148,7 +148,7 @@ label, the value in white, and a ↗ on the right. Hovering brightens the row, t
 the ↗. On phones the label hides and the value takes its place.
 
 ## Socials
-- Home: quiet mono links under the hero buttons (GitHub ↗ LinkedIn ↗ Mail ↗), same voice as "All posts ›" and the footer. No pills: the site has no rounded-pill shapes.
+- Home: none. The hero ends with its two buttons.
 - About: the full Contact Me list (Mail, GitHub, LinkedIn, Resume).
 
 ## Writing on the site
@@ -169,8 +169,9 @@ Each of these was built, shown and turned down. Ask before reviving any of them.
 - In articles: a drop cap, a bigger lede paragraph, an end-mark dot, a "copy title" T
   button, an italic serif subtitle, a coloured subscribe box.
 - Fonts: Geist ("too common"), Newsreader. The serif stays Playfair Display.
-- Social links as an icon row under the hero buttons, as a sentence in the intro
-  ("You can find me on …"), or as rounded pills.
+- Social links in the home hero in any form: an icon row under the buttons, quiet mono
+  links under the buttons (GitHub ↗ LinkedIn ↗ Mail ↗), a sentence in the intro
+  ("You can find me on …"), or rounded pills.
 - Reddit and Instagram links anywhere on the site.
 - Square icon buttons attached to or beside the hero buttons (four versions were mocked:
   resume + download joined or apart, mail + copy, both). Savar has a different
