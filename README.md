@@ -80,7 +80,21 @@ Notes:
 Small standalone tools live in a separate repo, [savar95x/react-apps](https://github.com/savar95x/react-apps), served by Vercel at `apps.savar.is-a.dev`. The search page lives there at `/search/`. Its project card here points to it, and the old address `savar.is-a.dev/work/search/` forwards there (`static/work/search/index.html`). Those pages load fonts and icons from this site.
 
 ## History
-Until December 2026 the Hugo source lived in [savar95x.github.io-hugo](https://github.com/savar95x/savar95x.github.io-hugo), and this repo held the generated HTML, copied over by hand. In December 2026 the site got a full overhaul (see DESIGN.md).
+Until December 2026 the Hugo source lived in [savar95x.github.io-hugo](https://github.com/savar95x/savar95x.github.io-hugo), and this repo held the generated HTML, copied over by hand.
+
+In December 2026 the UI got a round of improvements, kept close to the original look (details in DESIGN.md):
+- IBM Plex Sans for text and IBM Plex Mono for dates and meta; Playfair Display stays for headings. All fonts and icons are self-hosted.
+- One type scale and one set of text tones across every page, with a smaller scale on phones.
+- Slightly darker neutral surfaces for more contrast.
+- A three-link header (Writing, Work, About) with a short centred underline under the active link, and a small, dim footer.
+- Calmer motion: no scroll reveals, page transitions, image zoom or card lift. Hovers only brighten.
+- One link style everywhere, with no underline on the chevron links ("All posts", "Back to").
+- Articles share one header: tag boxes with the category in blue, the title, a small caps subtitle, the date, read time, last updated and a copy-link button.
+- Section links on headings, tables that scroll sideways on phones, click-to-load videos and exercise video rows with a focused player.
+- Project write-ups use the same article layout. Projects have one-line descriptions and lowercase titles.
+- New Notes and /now pages.
+- A redesigned Contact Me list on About and plain mono social links under the home buttons.
+- A new favicon: a cursive s with a blue dot.
 
 ## Preview
 ![](static/imgs/preview.png)
