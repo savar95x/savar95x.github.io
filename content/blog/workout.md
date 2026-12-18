@@ -18,7 +18,7 @@ If you're here to learn as a beginner, I'd redirect you to [here](/blog/workout-
 
 ## Push
 - **Chest:** Incline Chest Press, on a machine. If there's no machine, Incline Dumbbell Press.
-- **Biceps:** A curl variation, then Hammer Curls
+- **Biceps:** Preacher Curls, then Hammer Curls
 - **Side Delts:** Dumbbell Lateral Raises. I'd prefer a machine but I don't have one, and cables don't feel that good to me.
 
 ## Legs
