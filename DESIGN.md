@@ -126,14 +126,17 @@ to `--clr-fg2` on hover.
 
 ## Phones (`static/phone.css`, 600px and below)
 The phone has its own layout, not the desktop one squeezed. All of it lives in one file.
-- 22 px side margins. Photos (home, newest post, article images) run edge to edge.
-- Home opens on the full-width photo, fading into the page, with the header over it.
-- No boxes around lists. Writing: newest post big, the rest as rows with a square thumbnail.
-  Work: rows with name, description and tags, split by hairlines.
+- 24 px side margins, spacing on an 8 px grid.
+- Home opens on the full-width photo, fading into the page, with the header over it. It is
+  the only image that runs edge to edge; every other image stays inside the margins with
+  rounded corners.
+- No boxes around lists. Writing: newest post big, the rest as rows (72 px thumbnail, meta,
+  title) separated by space. Work: name, description and tags, split by hairlines; the home
+  page leaves the tags out.
 - List pages have no "Back to Home"; the nav already covers it. Articles keep their back link.
-- Everything tappable is about 44 px tall. Rows brighten when pressed.
-- Footer: links spread across the width, © centred below.
-- Type: page titles 2.25 rem, sections 1.5 rem, body stays 1 rem.
+- Links have tap areas about 44 px tall. Rows brighten when pressed.
+- Footer: links in one centred group, © dimmer below.
+- Type: hero 32 px, page titles 28 px, sections 20 px, body 15 px, meta 12 px.
 
 ## Footer
 One line, plain, on desktop. Left: "© year Name" as text. Right: links in one group. All dim; hover
