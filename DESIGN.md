@@ -124,7 +124,10 @@ to `--clr-fg2` on hover.
 - Section spacing: `--section-gap` (3–4 rem).
 - Hero buttons: 18 × 32 px padding on desktop, 15 × 26 px on phones (styles in `layouts/index.html`).
 - Project descriptions are one line (about 40 characters); longer text is cut with "…".
-- Card insides: 2.25 × 2 rem on desktop, 1.75 × 1.5 rem on phones.
+- Card insides: 2.25 × 2 rem on desktop, 1.375 × 1.25 rem on phones.
+- Phones (`uplift.css` section 31): nav, footer and back links have a tap area about 44 px tall
+  (padding with an equal negative margin, so nothing moves), the back link sits close to the
+  header and title, the About photo is 120 px, and the subscribe box stacks.
 
 ## Footer
 One line, plain. Left: "© year Name" as text. Right: links in one group. All dim; hover
