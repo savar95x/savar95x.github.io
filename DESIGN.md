@@ -64,9 +64,7 @@ where everything is regular weight). One scale on every page (tokens in `uplift.
 | `--fs-small` | 0.875rem | nav, buttons, secondary links ("All posts", "Back to"), article meta |
 | `--fs-micro` | 0.8125rem | tags, card dates, footer; uppercase labels at 0.75rem |
 
-On phones (600px and below) the bigger tokens step down a notch: page title 1.75rem,
-section 1.375rem, card title 1.125rem (project names 1rem), body 1rem, descriptions
-0.875rem. Small and micro stay the same (`uplift.css` section 28).
+Phone sizes are set at the top of `static/phone.css`.
 
 Four tones: **strong** (headings, titles, active nav) > **body** (running text) >
 **muted** (descriptions, subtitles) > **quiet** (meta, labels, secondary links).
@@ -122,15 +120,23 @@ to `--clr-fg2` on hover.
 ## Layout
 - Content width 900 px with 4 vw side padding; header, footer and hairlines align to it.
 - Section spacing: `--section-gap` (3–4 rem).
-- Hero buttons: 18 × 32 px padding on desktop, 15 × 26 px on phones (styles in `layouts/index.html`).
+- Hero buttons: 18 × 32 px padding on desktop, two equal columns on phones (styles in `layouts/index.html`).
 - Project descriptions are one line (about 40 characters); longer text is cut with "…".
-- Card insides: 2.25 × 2 rem on desktop, 1.375 × 1.25 rem on phones.
-- Phones (`uplift.css` section 31): nav, footer and back links have a tap area about 44 px tall
-  (padding with an equal negative margin, so nothing moves), the back link sits close to the
-  header and title, the About photo is 120 px, and the subscribe box stacks.
+- Card insides: 2.25 × 2 rem on desktop.
+
+## Phones (`static/phone.css`, 600px and below)
+The phone has its own layout, not the desktop one squeezed. All of it lives in one file.
+- 22 px side margins. Photos (home, newest post, article images) run edge to edge.
+- Home opens on the full-width photo, fading into the page, with the header over it.
+- No boxes around lists. Writing: newest post big, the rest as rows with a square thumbnail.
+  Work: rows with name, description and tags, split by hairlines.
+- List pages have no "Back to Home"; the nav already covers it. Articles keep their back link.
+- Everything tappable is about 44 px tall. Rows brighten when pressed.
+- Footer: links spread across the width, © centred below.
+- Type: page titles 2.25 rem, sections 1.5 rem, body stays 1 rem.
 
 ## Footer
-One line, plain. Left: "© year Name" as text. Right: links in one group. All dim; hover
+One line, plain, on desktop. Left: "© year Name" as text. Right: links in one group. All dim; hover
 brightens one step.
 
 ## Borrowed from helenazhang.com and tobiasfried.com

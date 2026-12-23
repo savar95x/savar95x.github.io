@@ -657,23 +657,6 @@ main p a:not(.button):not(.big-text):hover, main li a:not(.button):hover, .descr
   .contact-label { display: none; }
 }
 
-/* ---------- 28. Phone type scale ----------
-   The desktop scale reads too big on phones. Below 600px every token steps down a notch;
-   nav, buttons and micro text are already small and stay as they are. */
-@media screen and (max-width: 600px) {
-  :root {
-    --fs-page-title: 1.75rem;   /* 28px */
-    --fs-section: 1.375rem;     /* 22px */
-    --fs-card-title: 1.125rem;  /* 18px */
-    --fs-body: 1rem;            /* 16px */
-    --fs-desc: 0.875rem;        /* 14px */
-  }
-  h1, .div h1 { font-size: var(--fs-page-title) !important; }
-  .prose { font-size: var(--fs-body); }
-  .prose h3 { font-size: 1.125rem; }
-  .card .heading { font-size: 1rem !important; }
-}
-
 /* ---------- 29. Bare figures ----------
    For images with a transparent background (e.g. phone mockups): no box, border or radius,
    so they sit straight on the page. Use <figure class="bare">. */
@@ -689,47 +672,10 @@ main p a:not(.button):not(.big-text):hover, main li a:not(.button):hover, .descr
   .article-meta:has(.meta-updated) .meta-read { display: none; }
 }
 
-/* ---------- 31. Phone layout ----------
-   Same look, fitted to a phone: less dead space above titles, tighter cards, a subscribe
-   box that stacks, and links that are easy to tap. Padding with an equal negative margin
-   grows the tap area without moving anything. */
+/* ---------- 31. Small alignment fixes (every screen) ---------- */
 /* borders count towards the width, so images line up with the text column */
 .round-image, .prose img { box-sizing: border-box; }
 /* 404 text is a plain paragraph, no drop cap */
 #container.not-found > p:first-of-type::first-letter { all: unset; }
 
-@media screen and (max-width: 600px) {
-  /* tap areas: about 44px tall */
-  .nav-links > a { padding: 12px 8px; margin: -12px -8px; }
-  .nav-links > a::after { bottom: 8px; }
-  .site-footer .footer-links-row a { padding: 12px 8px; margin: -12px -8px; }
-  #container a.big-text { padding: 12px 0; }
-  .recents a.big-text { margin: 0.75rem 0 0; }
-
-  /* back link: chevron on the text edge, closer to the header and the title */
-  #container > a.big-text { margin: 0 0 0 -5px; }
-  .article-tags { margin-top: 1rem !important; }
-  #container > div > h1.article-title:first-child { margin-top: 1rem !important; }
-  #wrapper > .description h1:first-child { margin-top: 1rem; }
-
-  /* cards */
-  .card-article > .title-date, .card > .title-date { padding: 1.375rem 1.25rem; }
-  .arrow-icon { top: 1.25rem; right: 1.25rem; }
-  .card .description { margin-bottom: 0.5rem; }
-
-  /* About: a smaller photo leaves the text beside it a readable width */
-  .description img.round-image[align=right] {
-    width: 120px; height: 120px; margin: 1.3rem 0 0.75rem 1.25rem !important;
-  }
-
-  /* subscribe box: text, then button */
-  .subscribe { flex-direction: column; align-items: flex-start; gap: 1.25rem; }
-  .subscribe .button { margin: 0 !important; }
-}
-
-/* very small phones: let the article dates wrap instead of widening the page */
-@media screen and (max-width: 360px) {
-  .article-meta:has(.meta-updated) { flex-wrap: wrap; row-gap: 0.25rem; position: relative; padding-right: 2.5rem; }
-  .article-meta:has(.meta-updated) .meta-dot { display: none; }
-  .article-meta:has(.meta-updated) .copy-wrapper { position: absolute; right: 0; top: 0; }
-}
+/* The phone layout lives in phone.css. */
